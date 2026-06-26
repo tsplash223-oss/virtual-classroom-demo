@@ -1,0 +1,19 @@
+{
+  "name": "greenlight-translation-backend",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "db:setup": "node scripts/setupDatabase.js",
+    "gmail:token": "node scripts/generateGmailRefreshToken.js",
+    "test:scheduler": "node scripts/testEmailScheduler.js",
+    "dev": "node --watch server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "pg": "^8.22.0"
+  }
+}

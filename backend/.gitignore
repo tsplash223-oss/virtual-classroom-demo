@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+data/*.json
+keys/*
+!keys/.gitkeep
+jaas-private.key.pk
+node_modules/
+dist/
+*.pk

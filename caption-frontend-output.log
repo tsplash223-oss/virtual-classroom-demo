@@ -1,0 +1,107 @@
+
+> frontend@0.0.0 dev
+> vite
+
+[2m11:18:32 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m Re-optimizing dependencies because vite config has changed
+
+  [32m[1mVITE[22m v8.0.16[39m  [2mready in [0m[1m134[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+[2m  [32m➜[39m  [1mNetwork[22m[2m: use [22m[1m--host[22m[2m to expose[22m
+[2m11:29:32 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/LiveCaptionPanel.jsx[22m
+[2m11:29:50 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/LiveCaptionPanel.jsx[22m
+[2m11:29:51 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m11:30:21 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/LiveCaptionPanel.jsx[22m
+[2m11:31:01 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/LiveCaptionPanel.jsx[22m
+[2m11:31:25 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/LiveCaptionPanel.jsx[22m
+[2m11:31:37 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/LiveCaptionPanel.jsx[22m
+[2m11:31:37 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/LiveCaptionPanel.jsx[22m
+[2m11:39:30 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/LiveCaptionPanel.jsx[22m
+[2m11:39:30 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m11:39:32 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/components/StudentCaptionChannel.jsx[22m
+[2m11:39:33 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/ClassroomCaptions.jsx[22m
+[2m11:39:34 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.css[22m
+[2m11:40:07 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/LiveCaptionPanel.jsx[22m
+[2m11:56:51 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/components/ClassroomVideo.jsx, /src/pages/ManagementTrainingPage.jsx, /src/pages/SchedulePage.jsx, /src/components/ClassJoinControls.jsx[22m
+[2m11:56:51 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/ClassroomVideo.jsx[22m
+[2m11:56:52 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/ClassJoinControls.jsx[22m
+[2m11:56:53 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/StudentsPage.jsx, /src/pages/ClassesPage.jsx, /src/pages/AssignStudentsPage.jsx, /src/pages/StudentPortalPage.jsx, /src/App.jsx, /src/components/LiveCaptionPanel.jsx, /src/pages/TranslationPage.jsx[22m
+[2m11:57:08 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m11:57:59 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m11:58:00 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/ClassesPage.jsx[22m
+[2m11:58:14 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/pages/EmailCenterPage.jsx, /src/pages/ClassRosterPage.jsx[22m
+[2m11:58:16 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/pages/EmailCenterPage.jsx, /src/pages/ClassRosterPage.jsx[22m
+[2m11:58:17 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/ClassJoinControls.jsx[22m
+[2m11:58:58 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/components/ClassroomVideo.jsx, /src/pages/ManagementTrainingPage.jsx, /src/pages/SchedulePage.jsx, /src/components/ClassJoinControls.jsx[22m
+[2m11:58:59 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m11:59:00 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/ClassJoinControls.jsx[22m
+[2m11:59:48 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/ClassJoinControls.jsx[22m
+[2m12:00:21 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/components/ClassroomVideo.jsx, /src/pages/ManagementTrainingPage.jsx, /src/pages/SchedulePage.jsx, /src/components/ClassJoinControls.jsx[22m
+[2m12:05:28 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/pages/EmailCenterPage.jsx, /src/pages/ClassRosterPage.jsx[22m
+[2m12:05:44 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m1:10:14 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/components/ClassroomVideo.jsx, /src/pages/ManagementTrainingPage.jsx, /src/pages/SchedulePage.jsx, /src/components/ClassJoinControls.jsx[22m
+[2m1:10:15 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/components/ClassroomVideo.jsx, /src/pages/ManagementTrainingPage.jsx, /src/pages/SchedulePage.jsx, /src/components/ClassJoinControls.jsx[22m
+[2m1:10:16 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/ClassroomVideo.jsx[22m
+[2m1:10:17 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m1:10:18 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/StudentsPage.jsx, /src/pages/ClassesPage.jsx, /src/pages/AssignStudentsPage.jsx, /src/pages/StudentPortalPage.jsx, /src/App.jsx, /src/components/LiveCaptionPanel.jsx, /src/pages/TranslationPage.jsx[22m
+[2m1:10:19 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.css[22m
+[2m1:11:11 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/components/ClassroomVideo.jsx, /src/pages/ManagementTrainingPage.jsx, /src/pages/SchedulePage.jsx, /src/components/ClassJoinControls.jsx[22m
+[2m1:13:01 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m1:13:02 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/ManagementTrainingPage.jsx[22m
+[2m2:00:25 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/components/ClassroomVideo.jsx, /src/pages/ManagementTrainingPage.jsx, /src/pages/SchedulePage.jsx, /src/components/ClassJoinControls.jsx[22m
+[2m2:00:26 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/components/ClassroomVideo.jsx, /src/pages/ManagementTrainingPage.jsx, /src/pages/SchedulePage.jsx, /src/components/ClassJoinControls.jsx[22m
+[2m2:00:28 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/ClassroomVideo.jsx[22m
+[2m2:00:28 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/ClassroomVideo.jsx[22m
+[2m2:00:29 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m2:01:27 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/pages/ManagementTrainingPage.jsx, /src/pages/SchedulePage.jsx[22m
+[2m2:01:28 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m2:01:29 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/ManagementTrainingPage.jsx[22m
+[2m2:02:15 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/ClassroomVideo.jsx[22m
+[2m2:03:07 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/pages/ManagementTrainingPage.jsx, /src/pages/SchedulePage.jsx[22m
+[2m2:03:07 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/ManagementTrainingPage.jsx[22m
+[2m2:03:09 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/SchedulePage.jsx[22m
+[2m2:03:09 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m2:11:37 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/pages/ManagementTrainingPage.jsx, /src/pages/SchedulePage.jsx, /src/components/ClassJoinControls.jsx, /src/components/ClassroomVideo.jsx[22m
+[2m2:11:38 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/pages/ManagementTrainingPage.jsx, /src/pages/SchedulePage.jsx, /src/components/ClassJoinControls.jsx, /src/components/ClassroomVideo.jsx[22m
+[2m2:11:39 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m2:11:40 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/ClassJoinControls.jsx[22m
+[2m2:11:41 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m2:12:07 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m2:13:19 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/pages/ManagementTrainingPage.jsx, /src/pages/SchedulePage.jsx, /src/components/ClassJoinControls.jsx, /src/components/ClassroomVideo.jsx[22m
+[2m2:25:41 PM[22m [36m[1m[vite][22m[39m [32mvite.config.js changed, restarting server...[39m
+[2m2:25:41 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m Re-optimizing dependencies because vite config has changed
+[2m2:25:41 PM[22m [36m[1m[vite][22m[39m server restarted.
+[2m2:25:42 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/components/ClassroomVideo.jsx, /src/pages/ManagementTrainingPage.jsx, /src/components/ClassJoinControls.jsx, /src/pages/SchedulePage.jsx[22m
+[2m2:25:44 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m2:25:55 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m2:26:05 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/components/ClassroomVideo.jsx, /src/pages/ManagementTrainingPage.jsx, /src/components/ClassJoinControls.jsx, /src/pages/SchedulePage.jsx[22m
+[2m2:26:06 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m3:16:40 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/pages/EmailCenterPage.jsx, /src/pages/ClassRosterPage.jsx[22m
+[2m3:16:40 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/pages/EmailCenterPage.jsx, /src/pages/ClassRosterPage.jsx[22m
+[2m3:18:04 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m3:18:34 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m3:18:35 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/components/ClassroomVideo.jsx, /src/pages/ManagementTrainingPage.jsx, /src/components/ClassJoinControls.jsx, /src/pages/SchedulePage.jsx[22m
+[2m3:19:58 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m3:19:59 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/StudentPortalPage.jsx[22m
+[2m3:20:00 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/AttendancePage.jsx[22m
+[2m3:21:27 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/ClassroomVideo.jsx, /src/App.jsx, /src/components/StudentCaptionChannel.jsx, /src/pages/AttendancePage.jsx, /src/pages/StudentPortalPage.jsx, /src/pages/ClassRosterPage.jsx, /src/pages/EmailCenterPage.jsx, /src/pages/UserAccountsPage.jsx, /src/pages/SchedulePage.jsx, /src/pages/ManagementTrainingPage.jsx, /src/components/LiveCaptionPanel.jsx, /src/pages/TranslationPage.jsx[22m
+[2m3:21:28 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m3:24:13 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/components/ClassroomVideo.jsx, /src/pages/ManagementTrainingPage.jsx, /src/components/ClassJoinControls.jsx, /src/pages/SchedulePage.jsx[22m
+[2m3:36:04 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m3:36:28 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m3:37:41 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/ClassesPage.jsx[22m
+[2m3:37:42 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/ClassesPage.jsx[22m
+[2m3:38:26 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/AssignStudentsPage.jsx[22m
+[2m3:38:26 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/AssignStudentsPage.jsx[22m
+[2m3:39:15 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m3:39:16 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/ClassesPage.jsx[22m
+[2m3:39:17 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.css[22m
+[2m3:44:09 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m3:45:06 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m3:45:07 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/StudentPortalPage.jsx[22m
+[2m3:45:28 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m3:45:29 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/AssignStudentsPage.jsx[22m
+[2m3:46:13 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m3:46:29 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m3:47:10 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/ClassRosterPage.jsx[22m
+[2m3:47:11 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/StudentPortalPage.jsx[22m
