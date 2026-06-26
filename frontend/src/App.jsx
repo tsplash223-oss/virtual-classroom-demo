@@ -10,7 +10,6 @@ import StudentsPage from "./pages/StudentsPage";
 import AttendancePage from "./pages/AttendancePage";
 import ClassesPage from "./pages/ClassesPage";
 import SchedulePage from "./pages/SchedulePage.jsx";
-import TranslationPage from "./pages/TranslationPage";
 import AssignStudentsPage from "./pages/AssignStudentsPage.jsx";
 import ManagementTrainingPage from "./pages/ManagementTrainingPage.jsx";
 import EmailCenterPage from "./pages/EmailCenterPage.jsx";
@@ -92,7 +91,6 @@ const roleNavigation = {
     { screen: "assign", label: "Assign Students" },
     { screen: "classRoster", label: "Class Roster" },
     { screen: "attendance", label: "Attendance" },
-    { screen: "translation", label: "Translation" },
     { screen: "email", label: "Email Center" },
     { screen: "management", label: "Management Training" },
     { screen: "userAccounts", label: "User Accounts" },
@@ -105,7 +103,6 @@ const roleNavigation = {
     { screen: "assign", label: "Assign Students" },
     { screen: "classRoster", label: "Class Roster" },
     { screen: "attendance", label: "Attendance" },
-    { screen: "translation", label: "Translation" },
     { screen: "email", label: "Email Center" },
     { screen: "management", label: "Management Training" },
   ],
@@ -115,7 +112,6 @@ const roleNavigation = {
     { screen: "classes", label: "Classes" },
     { screen: "classRoster", label: "Class Roster" },
     { screen: "attendance", label: "Attendance" },
-    { screen: "translation", label: "Translation" },
     { screen: "management", label: "Management Training" },
   ],
   Student: [{ screen: "studentPortal", label: "Student Portal" }],
@@ -1294,8 +1290,6 @@ function App() {
       );
     }
 
-    if (screen === "translation") return <TranslationPage />;
-
     if (screen === "management") {
       return (
         <ManagementTrainingPage
@@ -1505,9 +1499,6 @@ function App() {
 
               <button className="panel-action" onClick={() => navigateTo("attendance")}>
                 Start Attendance
-              </button>
-              <button className="panel-action" onClick={() => navigateTo("translation")}>
-                Open Translation
               </button>
               <button className="panel-action" onClick={handleEndClass}>
                 End Class

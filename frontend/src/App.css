@@ -1029,88 +1029,6 @@ td {
   height: 72px;
   object-fit: contain;
 }
-.translation-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 16px;
-}
-
-.translation-page-heading {
-  display: flex;
-  justify-content: space-between;
-  gap: 16px;
-  align-items: flex-start;
-}
-
-.translation-status-badge {
-  display: inline-flex;
-  align-items: center;
-  border: 1px solid #cfe8b8;
-  border-radius: 999px;
-  color: #426b1f;
-  background: #f0f8e8;
-  font-size: 12px;
-  font-weight: 900;
-  padding: 8px 12px;
-  white-space: nowrap;
-}
-
-.translation-grid textarea,
-.translation-grid select {
-  width: 100%;
-  padding: 14px;
-  border-radius: 12px;
-  border: 1px solid #d8e0d2;
-  margin-top: 10px;
-  margin-bottom: 15px;
-}
-
-.translation-grid textarea {
-  min-height: 96px;
-  resize: vertical;
-}
-
-.translation-action {
-  width: 100%;
-  background: #75b926;
-  color: #ffffff;
-  border: none;
-  border-radius: 12px;
-  padding: 14px;
-  font-weight: 900;
-}
-
-.translation-action:hover {
-  background: #639f22;
-}
-
-.speech-controls {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 10px;
-  margin-bottom: 12px;
-}
-
-.speech-control-button {
-  background: #21301a;
-  color: #ffffff;
-  border: none;
-  border-radius: 12px;
-  padding: 12px;
-  font-weight: 900;
-}
-
-.speech-control-button.secondary {
-  background: #eef4e8;
-  color: #36551f;
-  border: 1px solid #cfe0c2;
-}
-
-.speech-control-button:disabled {
-  cursor: not-allowed;
-  opacity: 0.55;
-}
-
 .speech-status-row {
   display: flex;
   margin-bottom: 12px;
@@ -1147,31 +1065,6 @@ td {
   font-size: 13px;
   font-weight: 800;
   line-height: 1.4;
-}
-
-.translation-note {
-  margin-top: 15px;
-  padding: 12px;
-  background: #f5f8ef;
-  border-radius: 12px;
-}
-
-.translated-card {
-  background: #f8fcf4;
-}
-
-.translated-language {
-  font-weight: 700;
-  color: #75b926;
-}
-
-.translated-output {
-  margin-top: 15px;
-  padding: 16px;
-  background: white;
-  border-radius: 12px;
-  min-height: 120px;
-  line-height: 1.6;
 }
 
 .panel-action {
