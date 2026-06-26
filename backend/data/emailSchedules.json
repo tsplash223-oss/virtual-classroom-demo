@@ -1,0 +1,814 @@
+[
+  {
+    "id": "1782145354532",
+    "assignmentId": "1782145354532",
+    "studentId": 1782145330412,
+    "classId": 1782145349100,
+    "recipient": "fasorantite@gmail.com",
+    "studentName": "LUKE BASH",
+    "payload": {
+      "firstName": "LUKE",
+      "lastName": "BASH",
+      "course": "Defensive Driving",
+      "courseName": "Defensive Driving",
+      "className": "like",
+      "classDate": "2026-06-22",
+      "classTime": "13:00",
+      "joinLink": "http://localhost:5173"
+    },
+    "createdAt": "2026-06-22T17:56:49.530Z",
+    "updatedAt": "2026-06-22T18:11:49.917Z",
+    "reminder": {
+      "scheduledFor": "2026-06-22T18:08:56.283Z",
+      "sendAt": "2026-06-22T18:08:56.283Z",
+      "status": "Sent",
+      "sentAt": "2026-06-22T18:09:04.888Z",
+      "error": null,
+      "messageId": "19ef0858ad26f869",
+      "threadId": "19ef0858ad26f869"
+    },
+    "startingSoon": {
+      "scheduledFor": "2026-06-22T18:11:39.766Z",
+      "sendAt": "2026-06-22T18:11:39.766Z",
+      "status": "Sent",
+      "sentAt": "2026-06-22T18:11:49.916Z",
+      "error": null,
+      "messageId": "19ef0880e3552610",
+      "threadId": "19ef0880e3552610"
+    }
+  },
+  {
+    "id": "1782309946549",
+    "assignmentId": "1782309946549",
+    "studentId": 1782309938972,
+    "classId": 1782309793194,
+    "recipient": "tsplash223@gmail.com",
+    "studentName": "tsplash fash",
+    "payload": {
+      "firstName": "tsplash",
+      "lastName": "fash",
+      "course": "DUI Risk Class",
+      "courseName": "Defensive Driving",
+      "className": "temi 9 pm",
+      "classDate": "2026-06-24",
+      "classTime": "10:30",
+      "joinLink": "http://localhost:5173"
+    },
+    "createdAt": "2026-06-24T14:05:46.554Z",
+    "updatedAt": "2026-06-24T14:05:55.748Z",
+    "reminder": {
+      "scheduledFor": "2026-06-23T14:30:00.000Z",
+      "sendAt": "2026-06-23T14:30:00.000Z",
+      "status": "Sent",
+      "sentAt": "2026-06-24T14:05:54.856Z",
+      "error": null,
+      "messageId": "19ef9f3a5bb09ec9",
+      "threadId": "19ef9f3a5bb09ec9"
+    },
+    "startingSoon": {
+      "scheduledFor": "2026-06-24T14:00:00.000Z",
+      "sendAt": "2026-06-24T14:00:00.000Z",
+      "status": "Sent",
+      "sentAt": "2026-06-24T14:05:55.748Z",
+      "error": null,
+      "messageId": "19ef9f3a6d4c0ff2",
+      "threadId": "19ef9f3a6d4c0ff2"
+    }
+  },
+  {
+    "id": "1782313030054",
+    "assignmentId": "1782313030054",
+    "studentId": 1782312721665,
+    "classId": 1782311804199,
+    "recipient": "temilayo09@hotmail.com",
+    "studentName": "temi faashg",
+    "payload": {
+      "firstName": "temi",
+      "lastName": "faashg",
+      "course": "Defensive Driving",
+      "courseName": "Defensive Driving",
+      "className": "matthew 0",
+      "classDate": "2026-06-24",
+      "classTime": "10:36",
+      "joinLink": "https://meet.jit.si/greenlight-defensive-driving-20260624-class-1782311804199"
+    },
+    "createdAt": "2026-06-24T14:57:10.059Z",
+    "updatedAt": "2026-06-24T18:04:25.139Z",
+    "reminder": {
+      "scheduledFor": "2026-06-23T14:36:00.000Z",
+      "sendAt": "2026-06-23T14:36:00.000Z",
+      "status": "Sent",
+      "sentAt": "2026-06-24T14:57:11.447Z",
+      "error": null,
+      "messageId": "19efa229763b03b2",
+      "threadId": "19efa229763b03b2"
+    },
+    "startingSoon": {
+      "scheduledFor": "2026-06-24T14:06:00.000Z",
+      "sendAt": "2026-06-24T14:06:00.000Z",
+      "status": "Sent",
+      "sentAt": "2026-06-24T14:57:11.940Z",
+      "error": null,
+      "messageId": "19efa229638b3cbb",
+      "threadId": "19efa229638b3cbb"
+    }
+  },
+  {
+    "id": "1",
+    "assignmentId": "1",
+    "studentId": 1,
+    "classId": 1,
+    "recipient": "maria.garcia@example.com",
+    "studentName": "Maria Garcia",
+    "payload": {
+      "firstName": "Maria",
+      "lastName": "Garcia",
+      "course": "Defensive Driving",
+      "courseName": "Defensive Driving",
+      "className": "Defensive Driving Session",
+      "classDate": "2026-06-24",
+      "classTime": "10:00",
+      "joinLink": "http://localhost:5173/class/1"
+    },
+    "createdAt": "2026-06-24T16:05:44.362Z",
+    "updatedAt": "2026-06-24T19:41:22.842Z",
+    "reminder": {
+      "scheduledFor": "2026-06-23T14:00:00.000Z",
+      "sendAt": "2026-06-23T14:00:00.000Z",
+      "status": "Sent",
+      "sentAt": "2026-06-24T16:05:50.957Z",
+      "error": null,
+      "messageId": "19efa61716d74ea3",
+      "threadId": "19efa61716d74ea3"
+    },
+    "startingSoon": {
+      "scheduledFor": "2026-06-24T13:30:00.000Z",
+      "sendAt": "2026-06-24T13:30:00.000Z",
+      "status": "Sent",
+      "sentAt": "2026-06-24T16:05:51.390Z",
+      "error": null,
+      "messageId": "19efa6172d9e9d4a",
+      "threadId": "19efa6172d9e9d4a"
+    }
+  },
+  {
+    "id": "1782324409684",
+    "assignmentId": "1782324409684",
+    "studentId": 1782312721665,
+    "classId": 1782324377907,
+    "recipient": "temilayo09@hotmail.com",
+    "studentName": "temi faashg",
+    "payload": {
+      "firstName": "temi",
+      "lastName": "faashg",
+      "course": "Defensive Driving",
+      "courseName": "Defensive Driving",
+      "className": "math",
+      "classDate": "2026-06-24",
+      "classTime": "14:15",
+      "joinLink": "Not available"
+    },
+    "createdAt": "2026-06-24T18:06:49.690Z",
+    "updatedAt": "2026-06-24T18:06:57.105Z",
+    "reminder": {
+      "scheduledFor": "2026-06-23T18:15:00.000Z",
+      "sendAt": "2026-06-23T18:15:00.000Z",
+      "status": "Sent",
+      "sentAt": "2026-06-24T18:06:54.773Z",
+      "error": null,
+      "messageId": "19efad047fecaf06",
+      "threadId": "19efad047fecaf06"
+    },
+    "startingSoon": {
+      "scheduledFor": "2026-06-24T17:45:00.000Z",
+      "sendAt": "2026-06-24T17:45:00.000Z",
+      "status": "Sent",
+      "sentAt": "2026-06-24T18:06:57.104Z",
+      "error": null,
+      "messageId": "19efad04f612eafd",
+      "threadId": "19efad04f612eafd"
+    }
+  },
+  {
+    "id": "1782326555447",
+    "assignmentId": "1782326555447",
+    "studentId": 1782312721665,
+    "classId": 1782326415261,
+    "recipient": "temilayo09@hotmail.com",
+    "studentName": "temi faashg",
+    "payload": {
+      "firstName": "temi",
+      "lastName": "faashg",
+      "course": "Defensive Driving",
+      "courseName": "Defensive Driving",
+      "className": "mat",
+      "classDate": "2026-06-24",
+      "classTime": "14:43",
+      "joinLink": "http://localhost:5173/class/1782326415261"
+    },
+    "createdAt": "2026-06-24T18:42:35.452Z",
+    "updatedAt": "2026-06-26T14:27:03.848Z",
+    "reminder": {
+      "scheduledFor": "2026-06-23T18:43:00.000Z",
+      "sendAt": "2026-06-23T18:43:00.000Z",
+      "status": "Sent",
+      "sentAt": "2026-06-24T18:42:46.316Z",
+      "error": null,
+      "messageId": "19efaf11a1bdbf64",
+      "threadId": "19efaf11a1bdbf64"
+    },
+    "startingSoon": {
+      "scheduledFor": "2026-06-24T18:13:00.000Z",
+      "sendAt": "2026-06-24T18:13:00.000Z",
+      "status": "Sent",
+      "sentAt": "2026-06-24T18:42:46.760Z",
+      "error": null,
+      "messageId": "19efaf11d87556ad",
+      "threadId": "19efaf11d87556ad"
+    }
+  },
+  {
+    "id": "1782331184034",
+    "assignmentId": "1782331184034",
+    "studentId": 1782309938972,
+    "classId": 1782330907879,
+    "recipient": "tsplash223@gmail.com",
+    "studentName": "tsplash fash",
+    "payload": {
+      "firstName": "tsplash",
+      "lastName": "fash",
+      "course": "DUI Risk Class",
+      "courseName": "Defensive Driving",
+      "className": "mat ret",
+      "classDate": "2026-06-24",
+      "classTime": "15:57",
+      "joinLink": "http://localhost:5173/class/1782330907879"
+    },
+    "createdAt": "2026-06-24T19:59:44.040Z",
+    "updatedAt": "2026-06-26T14:27:03.847Z",
+    "reminder": {
+      "scheduledFor": "2026-06-23T19:57:00.000Z",
+      "sendAt": "2026-06-23T19:57:00.000Z",
+      "status": "Sent",
+      "sentAt": "2026-06-24T19:59:50.239Z",
+      "error": null,
+      "messageId": "19efb37aa6162d7a",
+      "threadId": "19efb37aa6162d7a"
+    },
+    "startingSoon": {
+      "scheduledFor": "2026-06-24T19:27:00.000Z",
+      "sendAt": "2026-06-24T19:27:00.000Z",
+      "status": "Sent",
+      "sentAt": "2026-06-24T19:59:50.668Z",
+      "error": null,
+      "messageId": "19efb37ace80776b",
+      "threadId": "19efb37ace80776b"
+    }
+  },
+  {
+    "id": "1782331184043",
+    "assignmentId": "1782331184043",
+    "studentId": 1782309938972,
+    "classId": 1782330907880,
+    "recipient": "tsplash223@gmail.com",
+    "studentName": "tsplash fash",
+    "payload": {
+      "firstName": "tsplash",
+      "lastName": "fash",
+      "course": "DUI Risk Class",
+      "courseName": "Defensive Driving",
+      "className": "mat ret",
+      "classDate": "2026-06-26",
+      "classTime": "15:57",
+      "joinLink": "http://localhost:5173/class/1782330907880"
+    },
+    "createdAt": "2026-06-24T19:59:44.046Z",
+    "updatedAt": "2026-06-26T14:27:03.846Z",
+    "reminder": {
+      "scheduledFor": "2026-06-25T19:57:00.000Z",
+      "sendAt": "2026-06-25T19:57:00.000Z",
+      "status": "Sent",
+      "sentAt": "2026-06-26T13:58:24.036Z",
+      "error": null,
+      "messageId": "19f0439795fd2588",
+      "threadId": "19f0439795fd2588"
+    },
+    "startingSoon": {
+      "scheduledFor": "2026-06-26T19:27:00.000Z",
+      "sendAt": "2026-06-26T19:27:00.000Z",
+      "status": "Scheduled",
+      "sentAt": null,
+      "error": null
+    }
+  },
+  {
+    "id": "1782331184050",
+    "assignmentId": "1782331184050",
+    "studentId": 1782309938972,
+    "classId": 1782330907881,
+    "recipient": "tsplash223@gmail.com",
+    "studentName": "tsplash fash",
+    "payload": {
+      "firstName": "tsplash",
+      "lastName": "fash",
+      "course": "DUI Risk Class",
+      "courseName": "Defensive Driving",
+      "className": "mat ret",
+      "classDate": "2026-06-29",
+      "classTime": "15:57",
+      "joinLink": "http://localhost:5173/class/1782330907881"
+    },
+    "createdAt": "2026-06-24T19:59:44.051Z",
+    "updatedAt": "2026-06-26T14:27:03.844Z",
+    "reminder": {
+      "scheduledFor": "2026-06-28T19:57:00.000Z",
+      "sendAt": "2026-06-28T19:57:00.000Z",
+      "status": "Scheduled",
+      "sentAt": null,
+      "error": null
+    },
+    "startingSoon": {
+      "scheduledFor": "2026-06-29T19:27:00.000Z",
+      "sendAt": "2026-06-29T19:27:00.000Z",
+      "status": "Scheduled",
+      "sentAt": null,
+      "error": null
+    }
+  },
+  {
+    "id": "1782331184056",
+    "assignmentId": "1782331184056",
+    "studentId": 1782309938972,
+    "classId": 1782330907882,
+    "recipient": "tsplash223@gmail.com",
+    "studentName": "tsplash fash",
+    "payload": {
+      "firstName": "tsplash",
+      "lastName": "fash",
+      "course": "DUI Risk Class",
+      "courseName": "Defensive Driving",
+      "className": "mat ret",
+      "classDate": "2026-07-01",
+      "classTime": "15:57",
+      "joinLink": "http://localhost:5173/class/1782330907882"
+    },
+    "createdAt": "2026-06-24T19:59:44.057Z",
+    "updatedAt": "2026-06-26T14:27:03.843Z",
+    "reminder": {
+      "scheduledFor": "2026-06-30T19:57:00.000Z",
+      "sendAt": "2026-06-30T19:57:00.000Z",
+      "status": "Scheduled",
+      "sentAt": null,
+      "error": null
+    },
+    "startingSoon": {
+      "scheduledFor": "2026-07-01T19:27:00.000Z",
+      "sendAt": "2026-07-01T19:27:00.000Z",
+      "status": "Scheduled",
+      "sentAt": null,
+      "error": null
+    }
+  },
+  {
+    "id": "1782331184063",
+    "assignmentId": "1782331184063",
+    "studentId": 1782309938972,
+    "classId": 1782330907883,
+    "recipient": "tsplash223@gmail.com",
+    "studentName": "tsplash fash",
+    "payload": {
+      "firstName": "tsplash",
+      "lastName": "fash",
+      "course": "DUI Risk Class",
+      "courseName": "Defensive Driving",
+      "className": "mat ret",
+      "classDate": "2026-07-03",
+      "classTime": "15:57",
+      "joinLink": "http://localhost:5173/class/1782330907883"
+    },
+    "createdAt": "2026-06-24T19:59:44.063Z",
+    "updatedAt": "2026-06-26T14:27:03.841Z",
+    "reminder": {
+      "scheduledFor": "2026-07-02T19:57:00.000Z",
+      "sendAt": "2026-07-02T19:57:00.000Z",
+      "status": "Scheduled",
+      "sentAt": null,
+      "error": null
+    },
+    "startingSoon": {
+      "scheduledFor": "2026-07-03T19:27:00.000Z",
+      "sendAt": "2026-07-03T19:27:00.000Z",
+      "status": "Scheduled",
+      "sentAt": null,
+      "error": null
+    }
+  },
+  {
+    "id": "1782331184069",
+    "assignmentId": "1782331184069",
+    "studentId": 1782309938972,
+    "classId": 1782330907884,
+    "recipient": "tsplash223@gmail.com",
+    "studentName": "tsplash fash",
+    "payload": {
+      "firstName": "tsplash",
+      "lastName": "fash",
+      "course": "DUI Risk Class",
+      "courseName": "Defensive Driving",
+      "className": "mat ret",
+      "classDate": "2026-07-06",
+      "classTime": "15:57",
+      "joinLink": "http://localhost:5173/class/1782330907884"
+    },
+    "createdAt": "2026-06-24T19:59:44.068Z",
+    "updatedAt": "2026-06-26T14:27:03.840Z",
+    "reminder": {
+      "scheduledFor": "2026-07-05T19:57:00.000Z",
+      "sendAt": "2026-07-05T19:57:00.000Z",
+      "status": "Scheduled",
+      "sentAt": null,
+      "error": null
+    },
+    "startingSoon": {
+      "scheduledFor": "2026-07-06T19:27:00.000Z",
+      "sendAt": "2026-07-06T19:27:00.000Z",
+      "status": "Scheduled",
+      "sentAt": null,
+      "error": null
+    }
+  },
+  {
+    "id": "1782331184075",
+    "assignmentId": "1782331184075",
+    "studentId": 1782309938972,
+    "classId": 1782330907885,
+    "recipient": "tsplash223@gmail.com",
+    "studentName": "tsplash fash",
+    "payload": {
+      "firstName": "tsplash",
+      "lastName": "fash",
+      "course": "DUI Risk Class",
+      "courseName": "Defensive Driving",
+      "className": "mat ret",
+      "classDate": "2026-07-08",
+      "classTime": "15:57",
+      "joinLink": "http://localhost:5173/class/1782330907885"
+    },
+    "createdAt": "2026-06-24T19:59:44.073Z",
+    "updatedAt": "2026-06-26T14:27:03.838Z",
+    "reminder": {
+      "scheduledFor": "2026-07-07T19:57:00.000Z",
+      "sendAt": "2026-07-07T19:57:00.000Z",
+      "status": "Scheduled",
+      "sentAt": null,
+      "error": null
+    },
+    "startingSoon": {
+      "scheduledFor": "2026-07-08T19:27:00.000Z",
+      "sendAt": "2026-07-08T19:27:00.000Z",
+      "status": "Scheduled",
+      "sentAt": null,
+      "error": null
+    }
+  },
+  {
+    "id": "1782331184081",
+    "assignmentId": "1782331184081",
+    "studentId": 1782309938972,
+    "classId": 1782330907886,
+    "recipient": "tsplash223@gmail.com",
+    "studentName": "tsplash fash",
+    "payload": {
+      "firstName": "tsplash",
+      "lastName": "fash",
+      "course": "DUI Risk Class",
+      "courseName": "Defensive Driving",
+      "className": "mat ret",
+      "classDate": "2026-07-10",
+      "classTime": "15:57",
+      "joinLink": "http://localhost:5173/class/1782330907886"
+    },
+    "createdAt": "2026-06-24T19:59:44.078Z",
+    "updatedAt": "2026-06-26T14:27:03.836Z",
+    "reminder": {
+      "scheduledFor": "2026-07-09T19:57:00.000Z",
+      "sendAt": "2026-07-09T19:57:00.000Z",
+      "status": "Scheduled",
+      "sentAt": null,
+      "error": null
+    },
+    "startingSoon": {
+      "scheduledFor": "2026-07-10T19:27:00.000Z",
+      "sendAt": "2026-07-10T19:27:00.000Z",
+      "status": "Scheduled",
+      "sentAt": null,
+      "error": null
+    }
+  },
+  {
+    "id": "1782331184087",
+    "assignmentId": "1782331184087",
+    "studentId": 1782309938972,
+    "classId": 1782330907887,
+    "recipient": "tsplash223@gmail.com",
+    "studentName": "tsplash fash",
+    "payload": {
+      "firstName": "tsplash",
+      "lastName": "fash",
+      "course": "DUI Risk Class",
+      "courseName": "Defensive Driving",
+      "className": "mat ret",
+      "classDate": "2026-07-13",
+      "classTime": "15:57",
+      "joinLink": "http://localhost:5173/class/1782330907887"
+    },
+    "createdAt": "2026-06-24T19:59:44.083Z",
+    "updatedAt": "2026-06-26T14:27:03.835Z",
+    "reminder": {
+      "scheduledFor": "2026-07-12T19:57:00.000Z",
+      "sendAt": "2026-07-12T19:57:00.000Z",
+      "status": "Scheduled",
+      "sentAt": null,
+      "error": null
+    },
+    "startingSoon": {
+      "scheduledFor": "2026-07-13T19:27:00.000Z",
+      "sendAt": "2026-07-13T19:27:00.000Z",
+      "status": "Scheduled",
+      "sentAt": null,
+      "error": null
+    }
+  },
+  {
+    "id": "1782331184094",
+    "assignmentId": "1782331184094",
+    "studentId": 1782309938972,
+    "classId": 1782330907888,
+    "recipient": "tsplash223@gmail.com",
+    "studentName": "tsplash fash",
+    "payload": {
+      "firstName": "tsplash",
+      "lastName": "fash",
+      "course": "DUI Risk Class",
+      "courseName": "Defensive Driving",
+      "className": "mat ret",
+      "classDate": "2026-07-15",
+      "classTime": "15:57",
+      "joinLink": "http://localhost:5173/class/1782330907888"
+    },
+    "createdAt": "2026-06-24T19:59:44.088Z",
+    "updatedAt": "2026-06-26T14:27:03.833Z",
+    "reminder": {
+      "scheduledFor": "2026-07-14T19:57:00.000Z",
+      "sendAt": "2026-07-14T19:57:00.000Z",
+      "status": "Scheduled",
+      "sentAt": null,
+      "error": null
+    },
+    "startingSoon": {
+      "scheduledFor": "2026-07-15T19:27:00.000Z",
+      "sendAt": "2026-07-15T19:27:00.000Z",
+      "status": "Scheduled",
+      "sentAt": null,
+      "error": null
+    }
+  },
+  {
+    "id": "1782331184100",
+    "assignmentId": "1782331184100",
+    "studentId": 1782309938972,
+    "classId": 1782330907889,
+    "recipient": "tsplash223@gmail.com",
+    "studentName": "tsplash fash",
+    "payload": {
+      "firstName": "tsplash",
+      "lastName": "fash",
+      "course": "DUI Risk Class",
+      "courseName": "Defensive Driving",
+      "className": "mat ret",
+      "classDate": "2026-07-17",
+      "classTime": "15:57",
+      "joinLink": "http://localhost:5173/class/1782330907889"
+    },
+    "createdAt": "2026-06-24T19:59:44.094Z",
+    "updatedAt": "2026-06-26T14:27:03.832Z",
+    "reminder": {
+      "scheduledFor": "2026-07-16T19:57:00.000Z",
+      "sendAt": "2026-07-16T19:57:00.000Z",
+      "status": "Scheduled",
+      "sentAt": null,
+      "error": null
+    },
+    "startingSoon": {
+      "scheduledFor": "2026-07-17T19:27:00.000Z",
+      "sendAt": "2026-07-17T19:27:00.000Z",
+      "status": "Scheduled",
+      "sentAt": null,
+      "error": null
+    }
+  },
+  {
+    "id": "1782331184106",
+    "assignmentId": "1782331184106",
+    "studentId": 1782309938972,
+    "classId": 1782330907890,
+    "recipient": "tsplash223@gmail.com",
+    "studentName": "tsplash fash",
+    "payload": {
+      "firstName": "tsplash",
+      "lastName": "fash",
+      "course": "DUI Risk Class",
+      "courseName": "Defensive Driving",
+      "className": "mat ret",
+      "classDate": "2026-07-20",
+      "classTime": "15:57",
+      "joinLink": "http://localhost:5173/class/1782330907890"
+    },
+    "createdAt": "2026-06-24T19:59:44.099Z",
+    "updatedAt": "2026-06-26T14:27:03.830Z",
+    "reminder": {
+      "scheduledFor": "2026-07-19T19:57:00.000Z",
+      "sendAt": "2026-07-19T19:57:00.000Z",
+      "status": "Scheduled",
+      "sentAt": null,
+      "error": null
+    },
+    "startingSoon": {
+      "scheduledFor": "2026-07-20T19:27:00.000Z",
+      "sendAt": "2026-07-20T19:27:00.000Z",
+      "status": "Scheduled",
+      "sentAt": null,
+      "error": null
+    }
+  },
+  {
+    "id": "1782331184113",
+    "assignmentId": "1782331184113",
+    "studentId": 1782309938972,
+    "classId": 1782330907891,
+    "recipient": "tsplash223@gmail.com",
+    "studentName": "tsplash fash",
+    "payload": {
+      "firstName": "tsplash",
+      "lastName": "fash",
+      "course": "DUI Risk Class",
+      "courseName": "Defensive Driving",
+      "className": "mat ret",
+      "classDate": "2026-07-22",
+      "classTime": "15:57",
+      "joinLink": "http://localhost:5173/class/1782330907891"
+    },
+    "createdAt": "2026-06-24T19:59:44.105Z",
+    "updatedAt": "2026-06-26T14:27:03.828Z",
+    "reminder": {
+      "scheduledFor": "2026-07-21T19:57:00.000Z",
+      "sendAt": "2026-07-21T19:57:00.000Z",
+      "status": "Scheduled",
+      "sentAt": null,
+      "error": null
+    },
+    "startingSoon": {
+      "scheduledFor": "2026-07-22T19:27:00.000Z",
+      "sendAt": "2026-07-22T19:27:00.000Z",
+      "status": "Scheduled",
+      "sentAt": null,
+      "error": null
+    }
+  },
+  {
+    "id": "1782331184119",
+    "assignmentId": "1782331184119",
+    "studentId": 1782309938972,
+    "classId": 1782330907892,
+    "recipient": "tsplash223@gmail.com",
+    "studentName": "tsplash fash",
+    "payload": {
+      "firstName": "tsplash",
+      "lastName": "fash",
+      "course": "DUI Risk Class",
+      "courseName": "Defensive Driving",
+      "className": "mat ret",
+      "classDate": "2026-07-24",
+      "classTime": "15:57",
+      "joinLink": "http://localhost:5173/class/1782330907892"
+    },
+    "createdAt": "2026-06-24T19:59:44.111Z",
+    "updatedAt": "2026-06-26T14:27:03.826Z",
+    "reminder": {
+      "scheduledFor": "2026-07-23T19:57:00.000Z",
+      "sendAt": "2026-07-23T19:57:00.000Z",
+      "status": "Scheduled",
+      "sentAt": null,
+      "error": null
+    },
+    "startingSoon": {
+      "scheduledFor": "2026-07-24T19:27:00.000Z",
+      "sendAt": "2026-07-24T19:27:00.000Z",
+      "status": "Scheduled",
+      "sentAt": null,
+      "error": null
+    }
+  },
+  {
+    "id": "1782331184126",
+    "assignmentId": "1782331184126",
+    "studentId": 1782309938972,
+    "classId": 1782330907893,
+    "recipient": "tsplash223@gmail.com",
+    "studentName": "tsplash fash",
+    "payload": {
+      "firstName": "tsplash",
+      "lastName": "fash",
+      "course": "DUI Risk Class",
+      "courseName": "Defensive Driving",
+      "className": "mat ret",
+      "classDate": "2026-07-27",
+      "classTime": "15:57",
+      "joinLink": "http://localhost:5173/class/1782330907893"
+    },
+    "createdAt": "2026-06-24T19:59:44.116Z",
+    "updatedAt": "2026-06-26T14:27:03.825Z",
+    "reminder": {
+      "scheduledFor": "2026-07-26T19:57:00.000Z",
+      "sendAt": "2026-07-26T19:57:00.000Z",
+      "status": "Scheduled",
+      "sentAt": null,
+      "error": null
+    },
+    "startingSoon": {
+      "scheduledFor": "2026-07-27T19:27:00.000Z",
+      "sendAt": "2026-07-27T19:27:00.000Z",
+      "status": "Scheduled",
+      "sentAt": null,
+      "error": null
+    }
+  },
+  {
+    "id": "1782331184132",
+    "assignmentId": "1782331184132",
+    "studentId": 1782309938972,
+    "classId": 1782330907894,
+    "recipient": "tsplash223@gmail.com",
+    "studentName": "tsplash fash",
+    "payload": {
+      "firstName": "tsplash",
+      "lastName": "fash",
+      "course": "DUI Risk Class",
+      "courseName": "Defensive Driving",
+      "className": "mat ret",
+      "classDate": "2026-07-29",
+      "classTime": "15:57",
+      "joinLink": "http://localhost:5173/class/1782330907894"
+    },
+    "createdAt": "2026-06-24T19:59:44.122Z",
+    "updatedAt": "2026-06-26T14:27:03.823Z",
+    "reminder": {
+      "scheduledFor": "2026-07-28T19:57:00.000Z",
+      "sendAt": "2026-07-28T19:57:00.000Z",
+      "status": "Scheduled",
+      "sentAt": null,
+      "error": null
+    },
+    "startingSoon": {
+      "scheduledFor": "2026-07-29T19:27:00.000Z",
+      "sendAt": "2026-07-29T19:27:00.000Z",
+      "status": "Scheduled",
+      "sentAt": null,
+      "error": null
+    }
+  },
+  {
+    "id": "1782331184139",
+    "assignmentId": "1782331184139",
+    "studentId": 1782309938972,
+    "classId": 1782330907895,
+    "recipient": "tsplash223@gmail.com",
+    "studentName": "tsplash fash",
+    "payload": {
+      "firstName": "tsplash",
+      "lastName": "fash",
+      "course": "DUI Risk Class",
+      "courseName": "Defensive Driving",
+      "className": "mat ret",
+      "classDate": "2026-07-31",
+      "classTime": "15:57",
+      "joinLink": "http://localhost:5173/class/1782330907895"
+    },
+    "createdAt": "2026-06-24T19:59:44.127Z",
+    "updatedAt": "2026-06-26T14:27:03.819Z",
+    "reminder": {
+      "scheduledFor": "2026-07-30T19:57:00.000Z",
+      "sendAt": "2026-07-30T19:57:00.000Z",
+      "status": "Scheduled",
+      "sentAt": null,
+      "error": null
+    },
+    "startingSoon": {
+      "scheduledFor": "2026-07-31T19:27:00.000Z",
+      "sendAt": "2026-07-31T19:27:00.000Z",
+      "status": "Scheduled",
+      "sentAt": null,
+      "error": null
+    }
+  }
+]
