@@ -2,6 +2,15 @@ import { createJaasToken } from "./jaasJwtService.js";
 import { getJitsiConfig, VIDEO_PROVIDER_NOT_CONFIGURED_MESSAGE } from "./jaasConfig.js";
 
 export function registerJaasRoutes(app) {
+  app.get("/api/video/status", (req, res) => {
+    const config = getJitsiConfig();
+    res.set("Cache-Control", "no-store");
+    return res.json({
+      configured: config.configured,
+      provider: "jaas",
+    });
+  });
+
   app.get("/api/jaas/config", (req, res) => {
     const config = getJitsiConfig();
     if (!config.configured) {

@@ -50,33 +50,6 @@ export const sampleStudents = [
   },
 ];
 
-export const sampleClasses = [
-  {
-    id: 1,
-    className: "Defensive Driving Session",
-    courseType: "Defensive Driving",
-    instructor: "Assigned Instructor",
-    date: "2026-06-24",
-    time: "10:00",
-    language: "English",
-    videoProvider: "jitsi",
-    roomName: "greenlight-defensive-driving-20260624-class-1",
-    meetingLink: "",
-    joinMode: "embedded",
-    joinOpenTime: "2026-06-24T09:30:00",
-    status: "Scheduled",
-  },
-];
+export const sampleClasses = [];
 
-export const sampleAssignments = [
-  {
-    id: 1,
-    studentId: 1,
-    classId: 1,
-    studentName: "Maria Garcia",
-    className: "Defensive Driving Session",
-    course: "Defensive Driving",
-    status: "Not Started",
-    completionDate: null,
-  },
-];
+export const sampleAssignments = [];

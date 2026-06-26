@@ -283,7 +283,7 @@
       "joinLink": "http://localhost:5173/class/1782330907880"
     },
     "createdAt": "2026-06-24T19:59:44.046Z",
-    "updatedAt": "2026-06-26T16:54:51.306Z",
+    "updatedAt": "2026-06-26T19:27:06.328Z",
     "reminder": {
       "scheduledFor": "2026-06-25T19:57:00.000Z",
       "sendAt": "2026-06-25T19:57:00.000Z",
@@ -296,9 +296,11 @@
     "startingSoon": {
       "scheduledFor": "2026-06-26T19:27:00.000Z",
       "sendAt": "2026-06-26T19:27:00.000Z",
-      "status": "Scheduled",
-      "sentAt": null,
-      "error": null
+      "status": "Sent",
+      "sentAt": "2026-06-26T19:27:06.327Z",
+      "error": null,
+      "messageId": "19f05666b9666ad5",
+      "threadId": "19f05666b9666ad5"
     }
   },
   {

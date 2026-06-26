@@ -124,6 +124,38 @@ async function ensureAttendanceIsOpen(classId) {
   }
 }
 
+async function repairClassMeetingRoom(classData) {
+  if (!classData?.id) return classData;
+
+  const roomName = String(classData.roomName || "").trim() || generateClassRoomName(classData);
+  const meetingLink = createConfiguredMeetingLink(roomName);
+  const needsRepair =
+    roomName !== classData.roomName ||
+    meetingLink !== String(classData.meetingLink || "").trim() ||
+    classData.videoProvider !== "jitsi" ||
+    classData.joinMode !== "embedded";
+
+  if (needsRepair) {
+    await query(
+      `UPDATE classes
+       SET room_name = $1,
+           meeting_link = NULLIF($2, ''),
+           video_provider = 'jitsi',
+           join_mode = 'embedded'
+       WHERE id = $3`,
+      [roomName, meetingLink, classData.id]
+    );
+  }
+
+  return {
+    ...classData,
+    roomName,
+    meetingLink,
+    videoProvider: "jitsi",
+    joinMode: "embedded",
+  };
+}
+
 export function registerDataRoutes(app) {
   app.get("/students", async (req, res) => {
     if (!isDatabaseConnected()) return sendLocalMode(res);
@@ -235,25 +267,7 @@ export function registerDataRoutes(app) {
     const result = await query(
       `SELECT ${CLASS_COLUMNS} FROM classes ORDER BY start_time ASC, id ASC`
     );
-    const repairedClasses = await Promise.all(result.rows.map(async (classData) => {
-      const roomName = String(classData.roomName || "").trim() || generateClassRoomName(classData);
-      const meetingLink = createConfiguredMeetingLink(roomName);
-      if (roomName !== classData.roomName || meetingLink !== classData.meetingLink) {
-        await query(
-          `UPDATE classes
-           SET room_name = $1, meeting_link = NULLIF($2, ''), video_provider = 'jitsi', join_mode = 'embedded'
-           WHERE id = $3`,
-          [roomName, meetingLink, classData.id]
-        );
-      }
-      return {
-        ...classData,
-        roomName,
-        meetingLink,
-        videoProvider: "jitsi",
-        joinMode: "embedded",
-      };
-    }));
+    const repairedClasses = await Promise.all(result.rows.map(repairClassMeetingRoom));
     res.json(repairedClasses);
   });
 
@@ -354,6 +368,10 @@ export function registerDataRoutes(app) {
         return res.status(409).json({
           error: `Class status cannot change from ${currentStatus} to ${nextStatus}.`,
         });
+      }
+      if (nextStatus === "Live") {
+        const classResult = await query(`SELECT ${CLASS_COLUMNS} FROM classes WHERE id = $1`, [id]);
+        await repairClassMeetingRoom(classResult.rows[0]);
       }
       updateBody.status = nextStatus;
     }

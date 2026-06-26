@@ -27,9 +27,11 @@ function resolvePrivateKeyPath(configuredPath) {
   }
 }
 
-function readPrivateKey(configuredPath) {
+function readPrivateKey(config) {
+  if (config.privateKey) return config.privateKey;
+
   try {
-    return readFileSync(resolvePrivateKeyPath(configuredPath), "utf8");
+    return readFileSync(resolvePrivateKeyPath(config.privateKeyPath), "utf8");
   } catch {
     const error = new Error(VIDEO_PROVIDER_NOT_CONFIGURED_MESSAGE);
     error.status = 503;
@@ -81,7 +83,7 @@ export function createJaasToken({ roomName, displayName, email, userId, role } =
   };
 
   const signingInput = `${encodeJson(header)}.${encodeJson(payload)}`;
-  const signature = sign("RSA-SHA256", Buffer.from(signingInput), readPrivateKey(config.privateKeyPath));
+  const signature = sign("RSA-SHA256", Buffer.from(signingInput), readPrivateKey(config));
   return {
     jwt: `${signingInput}.${signature.toString("base64url")}`,
     domain: config.domain,

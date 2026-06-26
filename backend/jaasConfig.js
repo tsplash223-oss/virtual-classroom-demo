@@ -8,12 +8,16 @@ function cleanPathPart(value) {
 export function getJitsiConfig() {
   const appId = cleanPathPart(process.env.JAAS_APP_ID);
   const keyId = cleanPathPart(process.env.JAAS_KEY_ID);
+  const privateKey = String(process.env.JAAS_PRIVATE_KEY || "")
+    .trim()
+    .replace(/\\n/g, "\n");
   const privateKeyPath = String(process.env.JAAS_PRIVATE_KEY_PATH || "").trim();
   return {
-    configured: Boolean(appId && keyId && privateKeyPath),
+    configured: Boolean(appId && keyId && (privateKey || privateKeyPath)),
     domain: JAAS_DOMAIN,
     appId,
     keyId,
+    privateKey,
     privateKeyPath,
   };
 }

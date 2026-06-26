@@ -12,9 +12,11 @@ import {
 import {
   createClassVideoSettings,
   ensureVideoSettings,
+  getBackendVideoStatus,
   getJitsiConfig,
   getJoinOpenTime,
   VIDEO_PROVIDER,
+  VIDEO_PROVIDER_NOT_CONFIGURED_MESSAGE,
 } from "./videoProviderService";
 import { generateRecurringSessionDates } from "./recurrenceService";
 
@@ -85,11 +87,14 @@ function normalizeClasses(classes, providerConfig = {}) {
 }
 
 async function getJaasPublicConfig() {
+  const videoStatus = await getBackendVideoStatus();
+  if (!videoStatus?.configured) {
+    throw new Error(VIDEO_PROVIDER_NOT_CONFIGURED_MESSAGE);
+  }
   try {
-    return await apiRequest("/api/jaas/config");
+    const config = await apiRequest("/api/jaas/config");
+    return { ...config, configured: true };
   } catch (error) {
-    const localConfig = getJitsiConfig();
-    if (localConfig.configured && localConfig.appId) return localConfig;
     throw error;
   }
 }

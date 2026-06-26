@@ -1,8 +1,12 @@
+import { apiRequest } from "./apiClient";
+
 export const VIDEO_PROVIDER = "jitsi";
 export const CLASSROOM_CLOSED_MESSAGE = "Classroom opens 30 minutes before the scheduled start time.";
 export const CLASSROOM_MISSING_ROOM_MESSAGE = "This class does not have a saved meeting room.";
 export const VIDEO_PROVIDER_NOT_CONFIGURED_MESSAGE = "Production video provider is not configured.";
 export const JOIN_WINDOW_MINUTES = 30;
+
+let backendVideoStatus = null;
 
 function cleanDomain(value) {
   return String(value || "").trim().replace(/^https?:\/\//i, "").replace(/\/$/, "");
@@ -15,7 +19,25 @@ function cleanPathPart(value) {
 export function getJitsiConfig() {
   const domain = cleanDomain(import.meta.env?.VITE_JITSI_DOMAIN || "8x8.vc");
   const appId = cleanPathPart(import.meta.env?.VITE_JAAS_APP_ID);
-  return { configured: domain === "8x8.vc", domain, appId };
+  const configured = backendVideoStatus
+    ? backendVideoStatus.configured === true
+    : Boolean(domain === "8x8.vc" && appId);
+  return { configured, domain, appId };
+}
+
+export function setBackendVideoStatus(status) {
+  backendVideoStatus = status
+    ? {
+        configured: status.configured === true,
+        provider: status.provider || "jaas",
+      }
+    : null;
+}
+
+export async function getBackendVideoStatus() {
+  const status = await apiRequest("/api/video/status");
+  setBackendVideoStatus(status);
+  return backendVideoStatus;
 }
 
 export function getJitsiDomain() {

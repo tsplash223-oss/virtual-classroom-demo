@@ -761,15 +761,28 @@ function App() {
     });
   };
 
-  const openClassroom = (classData) => {
-    const availability = getJoinAvailability(classData);
+  const refreshClassForJoin = async (classData) => {
+    if (!classData?.id) return classData;
+    const refreshedClasses = await getClasses();
+    setClasses(refreshedClasses);
+    return refreshedClasses.find((classItem) => String(classItem.id) === String(classData.id)) || classData;
+  };
+
+  const openClassroom = async (classData) => {
+    let joinClass = classData;
+    try {
+      joinClass = await refreshClassForJoin(classData);
+    } catch {
+      // Use the currently loaded class if a transient refresh fails.
+    }
+    const availability = getJoinAvailability(joinClass);
     if (!availability.isOpen) {
       window.alert(availability.message);
       return false;
     }
-    setActiveClassroom(classData || classes[0] || null);
-    setRequestedClassId(String(classData?.id || classes[0]?.id || ""));
-    setBrowserClassPath(classData?.id || classes[0]?.id);
+    setActiveClassroom(joinClass || classes[0] || null);
+    setRequestedClassId(String(joinClass?.id || classes[0]?.id || ""));
+    setBrowserClassPath(joinClass?.id || classes[0]?.id);
     navigateTo("classroom");
     return true;
   };
@@ -780,16 +793,22 @@ function App() {
       setDataError("Only a Scheduled class can be started.");
       return false;
     }
-    const availability = getJoinAvailability(classData, new Date(), true);
+    let startClass = classData;
+    try {
+      startClass = await refreshClassForJoin(classData);
+    } catch {
+      // The existing class object can still be used if refresh is unavailable.
+    }
+    const availability = getJoinAvailability(startClass, new Date(), true);
     if (!availability.isOpen) {
       window.alert(availability.message);
       return false;
     }
 
     try {
-      const liveClass = classData.status === "Live"
-        ? classData
-        : await updateStoredClass(classData.id, { status: "Live" });
+      const liveClass = startClass.status === "Live"
+        ? startClass
+        : await updateStoredClass(startClass.id, { status: "Live" });
       setClasses((currentClasses) =>
         currentClasses.map((classItem) =>
           String(classItem.id) === String(liveClass.id) ? liveClass : classItem
