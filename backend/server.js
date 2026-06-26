@@ -1,17 +1,27 @@
-import "dotenv/config";
+import dotenv from "dotenv";
+
+dotenv.config();
+
 import cors from "cors";
 import express from "express";
-import { registerDataRoutes } from "./dataRoutes.js";
-import { registerEmailRoutes } from "./emailRoutes.js";
-import { registerCaptionRoutes } from "./captionRoutes.js";
-import { registerJaasRoutes } from "./jaasRoutes.js";
-import { startEmailScheduler } from "./emailScheduler.js";
-import { checkDatabaseConnection } from "./db.js";
+
+const { registerDataRoutes } = await import("./dataRoutes.js");
+const { registerEmailRoutes } = await import("./emailRoutes.js");
+const { registerCaptionRoutes } = await import("./captionRoutes.js");
+const { registerJaasRoutes } = await import("./jaasRoutes.js");
+const { startEmailScheduler } = await import("./emailScheduler.js");
+const { checkDatabaseConnection } = await import("./db.js");
 
 const app = express();
 const PORT = process.env.PORT || 5000;
 const GOOGLE_TRANSLATE_URL =
   "https://translation.googleapis.com/language/translate/v2";
+const gmailEnvironmentVariables = [
+  "GMAIL_CLIENT_ID",
+  "GMAIL_CLIENT_SECRET",
+  "GMAIL_REFRESH_TOKEN",
+  "GMAIL_SENDER_EMAIL",
+];
 
 const languageCodeMap = {
   English: "en",
@@ -58,6 +68,10 @@ app.use(express.json({ limit: "15mb" }));
 const startupDatabaseStatus = await checkDatabaseConnection();
 console.info(`DATABASE_URL loaded: ${startupDatabaseStatus.databaseConfigured ? "yes" : "no"}`);
 console.info(`Database connected: ${startupDatabaseStatus.databaseConnected ? "yes" : "no"}`);
+for (const variableName of gmailEnvironmentVariables) {
+  const isLoaded = Boolean(String(process.env[variableName] || "").trim());
+  console.info(`${variableName} loaded: ${isLoaded ? "yes" : "no"}`);
+}
 
 registerDataRoutes(app);
 registerEmailRoutes(app);

@@ -207,7 +207,7 @@
       "joinLink": "http://localhost:5173/class/1782326415261"
     },
     "createdAt": "2026-06-24T18:42:35.452Z",
-    "updatedAt": "2026-06-26T14:27:03.848Z",
+    "updatedAt": "2026-06-26T16:54:51.309Z",
     "reminder": {
       "scheduledFor": "2026-06-23T18:43:00.000Z",
       "sendAt": "2026-06-23T18:43:00.000Z",
@@ -245,7 +245,7 @@
       "joinLink": "http://localhost:5173/class/1782330907879"
     },
     "createdAt": "2026-06-24T19:59:44.040Z",
-    "updatedAt": "2026-06-26T14:27:03.847Z",
+    "updatedAt": "2026-06-26T16:54:51.307Z",
     "reminder": {
       "scheduledFor": "2026-06-23T19:57:00.000Z",
       "sendAt": "2026-06-23T19:57:00.000Z",
@@ -283,7 +283,7 @@
       "joinLink": "http://localhost:5173/class/1782330907880"
     },
     "createdAt": "2026-06-24T19:59:44.046Z",
-    "updatedAt": "2026-06-26T14:27:03.846Z",
+    "updatedAt": "2026-06-26T16:54:51.306Z",
     "reminder": {
       "scheduledFor": "2026-06-25T19:57:00.000Z",
       "sendAt": "2026-06-25T19:57:00.000Z",
@@ -319,7 +319,7 @@
       "joinLink": "http://localhost:5173/class/1782330907881"
     },
     "createdAt": "2026-06-24T19:59:44.051Z",
-    "updatedAt": "2026-06-26T14:27:03.844Z",
+    "updatedAt": "2026-06-26T16:54:51.304Z",
     "reminder": {
       "scheduledFor": "2026-06-28T19:57:00.000Z",
       "sendAt": "2026-06-28T19:57:00.000Z",
@@ -353,7 +353,7 @@
       "joinLink": "http://localhost:5173/class/1782330907882"
     },
     "createdAt": "2026-06-24T19:59:44.057Z",
-    "updatedAt": "2026-06-26T14:27:03.843Z",
+    "updatedAt": "2026-06-26T16:54:51.302Z",
     "reminder": {
       "scheduledFor": "2026-06-30T19:57:00.000Z",
       "sendAt": "2026-06-30T19:57:00.000Z",
@@ -387,7 +387,7 @@
       "joinLink": "http://localhost:5173/class/1782330907883"
     },
     "createdAt": "2026-06-24T19:59:44.063Z",
-    "updatedAt": "2026-06-26T14:27:03.841Z",
+    "updatedAt": "2026-06-26T16:54:51.300Z",
     "reminder": {
       "scheduledFor": "2026-07-02T19:57:00.000Z",
       "sendAt": "2026-07-02T19:57:00.000Z",
@@ -421,7 +421,7 @@
       "joinLink": "http://localhost:5173/class/1782330907884"
     },
     "createdAt": "2026-06-24T19:59:44.068Z",
-    "updatedAt": "2026-06-26T14:27:03.840Z",
+    "updatedAt": "2026-06-26T16:54:51.298Z",
     "reminder": {
       "scheduledFor": "2026-07-05T19:57:00.000Z",
       "sendAt": "2026-07-05T19:57:00.000Z",
@@ -455,7 +455,7 @@
       "joinLink": "http://localhost:5173/class/1782330907885"
     },
     "createdAt": "2026-06-24T19:59:44.073Z",
-    "updatedAt": "2026-06-26T14:27:03.838Z",
+    "updatedAt": "2026-06-26T16:54:51.296Z",
     "reminder": {
       "scheduledFor": "2026-07-07T19:57:00.000Z",
       "sendAt": "2026-07-07T19:57:00.000Z",
@@ -489,7 +489,7 @@
       "joinLink": "http://localhost:5173/class/1782330907886"
     },
     "createdAt": "2026-06-24T19:59:44.078Z",
-    "updatedAt": "2026-06-26T14:27:03.836Z",
+    "updatedAt": "2026-06-26T16:54:51.294Z",
     "reminder": {
       "scheduledFor": "2026-07-09T19:57:00.000Z",
       "sendAt": "2026-07-09T19:57:00.000Z",
@@ -523,7 +523,7 @@
       "joinLink": "http://localhost:5173/class/1782330907887"
     },
     "createdAt": "2026-06-24T19:59:44.083Z",
-    "updatedAt": "2026-06-26T14:27:03.835Z",
+    "updatedAt": "2026-06-26T16:54:51.292Z",
     "reminder": {
       "scheduledFor": "2026-07-12T19:57:00.000Z",
       "sendAt": "2026-07-12T19:57:00.000Z",
@@ -557,7 +557,7 @@
       "joinLink": "http://localhost:5173/class/1782330907888"
     },
     "createdAt": "2026-06-24T19:59:44.088Z",
-    "updatedAt": "2026-06-26T14:27:03.833Z",
+    "updatedAt": "2026-06-26T16:54:51.290Z",
     "reminder": {
       "scheduledFor": "2026-07-14T19:57:00.000Z",
       "sendAt": "2026-07-14T19:57:00.000Z",
@@ -591,7 +591,7 @@
       "joinLink": "http://localhost:5173/class/1782330907889"
     },
     "createdAt": "2026-06-24T19:59:44.094Z",
-    "updatedAt": "2026-06-26T14:27:03.832Z",
+    "updatedAt": "2026-06-26T16:54:51.288Z",
     "reminder": {
       "scheduledFor": "2026-07-16T19:57:00.000Z",
       "sendAt": "2026-07-16T19:57:00.000Z",
@@ -625,7 +625,7 @@
       "joinLink": "http://localhost:5173/class/1782330907890"
     },
     "createdAt": "2026-06-24T19:59:44.099Z",
-    "updatedAt": "2026-06-26T14:27:03.830Z",
+    "updatedAt": "2026-06-26T16:54:51.287Z",
     "reminder": {
       "scheduledFor": "2026-07-19T19:57:00.000Z",
       "sendAt": "2026-07-19T19:57:00.000Z",
@@ -659,7 +659,7 @@
       "joinLink": "http://localhost:5173/class/1782330907891"
     },
     "createdAt": "2026-06-24T19:59:44.105Z",
-    "updatedAt": "2026-06-26T14:27:03.828Z",
+    "updatedAt": "2026-06-26T16:54:51.285Z",
     "reminder": {
       "scheduledFor": "2026-07-21T19:57:00.000Z",
       "sendAt": "2026-07-21T19:57:00.000Z",
@@ -693,7 +693,7 @@
       "joinLink": "http://localhost:5173/class/1782330907892"
     },
     "createdAt": "2026-06-24T19:59:44.111Z",
-    "updatedAt": "2026-06-26T14:27:03.826Z",
+    "updatedAt": "2026-06-26T16:54:51.282Z",
     "reminder": {
       "scheduledFor": "2026-07-23T19:57:00.000Z",
       "sendAt": "2026-07-23T19:57:00.000Z",
@@ -727,7 +727,7 @@
       "joinLink": "http://localhost:5173/class/1782330907893"
     },
     "createdAt": "2026-06-24T19:59:44.116Z",
-    "updatedAt": "2026-06-26T14:27:03.825Z",
+    "updatedAt": "2026-06-26T16:54:51.278Z",
     "reminder": {
       "scheduledFor": "2026-07-26T19:57:00.000Z",
       "sendAt": "2026-07-26T19:57:00.000Z",
@@ -761,7 +761,7 @@
       "joinLink": "http://localhost:5173/class/1782330907894"
     },
     "createdAt": "2026-06-24T19:59:44.122Z",
-    "updatedAt": "2026-06-26T14:27:03.823Z",
+    "updatedAt": "2026-06-26T16:54:51.280Z",
     "reminder": {
       "scheduledFor": "2026-07-28T19:57:00.000Z",
       "sendAt": "2026-07-28T19:57:00.000Z",
@@ -795,20 +795,100 @@
       "joinLink": "http://localhost:5173/class/1782330907895"
     },
     "createdAt": "2026-06-24T19:59:44.127Z",
-    "updatedAt": "2026-06-26T14:27:03.819Z",
+    "updatedAt": "2026-06-26T17:45:49.572Z",
     "reminder": {
-      "scheduledFor": "2026-07-30T19:57:00.000Z",
-      "sendAt": "2026-07-30T19:57:00.000Z",
-      "status": "Scheduled",
-      "sentAt": null,
-      "error": null
+      "scheduledFor": "2026-06-26T17:45:27.695Z",
+      "sendAt": "2026-06-26T17:45:27.695Z",
+      "status": "Sent",
+      "sentAt": "2026-06-26T17:45:49.571Z",
+      "error": null,
+      "messageId": "19f0509b016ce78c",
+      "threadId": "19f0509b016ce78c"
     },
     "startingSoon": {
-      "scheduledFor": "2026-07-31T19:27:00.000Z",
-      "sendAt": "2026-07-31T19:27:00.000Z",
-      "status": "Scheduled",
-      "sentAt": null,
-      "error": null
+      "scheduledFor": "2026-06-26T17:45:26.263Z",
+      "sendAt": "2026-06-26T17:45:26.263Z",
+      "status": "Sent",
+      "sentAt": "2026-06-26T17:45:29.239Z",
+      "error": null,
+      "messageId": "19f0509611662103",
+      "threadId": "19f0509611662103"
+    }
+  },
+  {
+    "id": "1782496167829",
+    "assignmentId": "1782496167829",
+    "studentId": 1782309938972,
+    "classId": 1,
+    "recipient": "tsplash223@gmail.com",
+    "studentName": "tsplash fash",
+    "payload": {
+      "firstName": "tsplash",
+      "lastName": "fash",
+      "course": "DUI Risk Class",
+      "courseName": "Defensive Driving",
+      "className": "fash",
+      "classDate": "2026-06-26",
+      "classTime": "17:51",
+      "joinLink": "http://localhost:5173/class/1"
+    },
+    "createdAt": "2026-06-26T17:49:28.015Z",
+    "updatedAt": "2026-06-26T17:50:47.824Z",
+    "reminder": {
+      "scheduledFor": "2026-06-25T17:51:00.000Z",
+      "sendAt": "2026-06-25T17:51:00.000Z",
+      "status": "Sent",
+      "sentAt": "2026-06-26T17:49:33.951Z",
+      "error": null,
+      "messageId": "19f050d1ca8aeff5",
+      "threadId": "19f050d1ca8aeff5"
+    },
+    "startingSoon": {
+      "scheduledFor": "2026-06-26T17:21:00.000Z",
+      "sendAt": "2026-06-26T17:21:00.000Z",
+      "status": "Sent",
+      "sentAt": "2026-06-26T17:49:34.347Z",
+      "error": null,
+      "messageId": "19f050d1e4c4aad6",
+      "threadId": "19f050d1e4c4aad6"
+    }
+  },
+  {
+    "id": "1782496201381",
+    "assignmentId": "1782496201381",
+    "studentId": 1782312721665,
+    "classId": 1,
+    "recipient": "temilayo09@hotmail.com",
+    "studentName": "temi faashg",
+    "payload": {
+      "firstName": "temi",
+      "lastName": "faashg",
+      "course": "Defensive Driving",
+      "courseName": "Defensive Driving",
+      "className": "fash",
+      "classDate": "2026-06-26",
+      "classTime": "17:51",
+      "joinLink": "http://localhost:5173/class/1"
+    },
+    "createdAt": "2026-06-26T17:50:02.330Z",
+    "updatedAt": "2026-06-26T17:50:47.822Z",
+    "reminder": {
+      "scheduledFor": "2026-06-25T17:51:00.000Z",
+      "sendAt": "2026-06-25T17:51:00.000Z",
+      "status": "Sent",
+      "sentAt": "2026-06-26T17:50:03.854Z",
+      "error": null,
+      "messageId": "19f050d911d44eae",
+      "threadId": "19f050d911d44eae"
+    },
+    "startingSoon": {
+      "scheduledFor": "2026-06-26T17:21:00.000Z",
+      "sendAt": "2026-06-26T17:21:00.000Z",
+      "status": "Sent",
+      "sentAt": "2026-06-26T17:50:04.262Z",
+      "error": null,
+      "messageId": "19f050d9223c038e",
+      "threadId": "19f050d9223c038e"
     }
   }
 ]

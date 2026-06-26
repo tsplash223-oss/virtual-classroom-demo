@@ -1,15 +1,12 @@
 import dotenv from "dotenv";
+import { google } from "googleapis";
 import { createInterface } from "node:readline/promises";
 import { stdin as input, stdout as output } from "node:process";
 
 dotenv.config();
 
-const GOOGLE_AUTH_URL = "https://accounts.google.com/o/oauth2/v2/auth";
-const GOOGLE_TOKEN_URL = "https://oauth2.googleapis.com/token";
 const GMAIL_SEND_SCOPE = "https://www.googleapis.com/auth/gmail.send";
-const redirectUri =
-  process.env.GMAIL_OAUTH_REDIRECT_URI ||
-  "http://localhost:3000/oauth2callback";
+const REDIRECT_URI = "http://localhost:3000/oauth2callback";
 
 function requireEnvironmentVariable(name) {
   const value = String(process.env[name] || "").trim();
@@ -20,38 +17,42 @@ function requireEnvironmentVariable(name) {
 }
 
 function extractAuthorizationCode(value) {
-  const trimmedValue = value.trim();
+  const trimmedValue = value.trim().replace(/^["']|["']$/g, "");
   if (!trimmedValue) return "";
 
   try {
     const redirectedUrl = new URL(trimmedValue);
-    return redirectedUrl.searchParams.get("code") || "";
+    return redirectedUrl.searchParams.get("code")?.trim() || "";
   } catch {
     return trimmedValue;
   }
 }
 
+function googleErrorResponse(error) {
+  return error?.response?.data || error?.errors || error?.message || error;
+}
+
 async function main() {
   const clientId = requireEnvironmentVariable("GMAIL_CLIENT_ID");
   const clientSecret = requireEnvironmentVariable("GMAIL_CLIENT_SECRET");
-  const authorizationUrl = new URL(GOOGLE_AUTH_URL);
-  authorizationUrl.search = new URLSearchParams({
-    client_id: clientId,
-    redirect_uri: redirectUri,
-    response_type: "code",
-    scope: GMAIL_SEND_SCOPE,
+
+  const oauth2Client = new google.auth.OAuth2(
+    clientId,
+    clientSecret,
+    REDIRECT_URI
+  );
+
+  const authorizationUrl = oauth2Client.generateAuthUrl({
     access_type: "offline",
     prompt: "consent",
-    include_granted_scopes: "true",
-  }).toString();
+    scope: [GMAIL_SEND_SCOPE],
+  });
 
   console.log("\nGmail OAuth refresh-token helper\n");
-  console.log(`Redirect URI: ${redirectUri}`);
-  console.log(
-    "Make sure this exact redirect URI is allowed for your Google OAuth client."
-  );
+  console.log(`Redirect URI: ${REDIRECT_URI}`);
+  console.log("Use a Google Desktop OAuth client for this helper.");
   console.log("\nOpen this authorization URL in your browser:\n");
-  console.log(authorizationUrl.toString());
+  console.log(authorizationUrl);
   console.log(
     "\nAfter approval, copy the code query parameter from the redirected URL."
   );
@@ -66,28 +67,17 @@ async function main() {
     throw new Error("No authorization code was provided.");
   }
 
-  const tokenResponse = await fetch(GOOGLE_TOKEN_URL, {
-    method: "POST",
-    headers: { "Content-Type": "application/x-www-form-urlencoded" },
-    body: new URLSearchParams({
-      code: authorizationCode,
-      client_id: clientId,
-      client_secret: clientSecret,
-      redirect_uri: redirectUri,
-      grant_type: "authorization_code",
-    }),
-  });
-  const tokenData = await tokenResponse.json().catch(() => null);
-
-  if (!tokenResponse.ok) {
-    throw new Error(
-      tokenData?.error_description ||
-        tokenData?.error ||
-        "Google rejected the authorization code."
-    );
+  let tokens;
+  try {
+    const tokenResult = await oauth2Client.getToken(authorizationCode);
+    tokens = tokenResult.tokens;
+  } catch (error) {
+    console.error("\nGoogle token exchange failed. Full response data:\n");
+    console.error(JSON.stringify(googleErrorResponse(error), null, 2));
+    throw new Error("Google rejected the authorization code.");
   }
 
-  if (!tokenData?.refresh_token) {
+  if (!tokens?.refresh_token) {
     throw new Error(
       "Google did not return a refresh token. Revoke the app grant if necessary, then run this helper again with prompt=consent."
     );
@@ -95,7 +85,7 @@ async function main() {
 
   console.log("\nRefresh token generated successfully.");
   console.log("Copy it into backend/.env as GMAIL_REFRESH_TOKEN.\n");
-  console.log(tokenData.refresh_token);
+  console.log(`GMAIL_REFRESH_TOKEN=${tokens.refresh_token}`);
   console.log("\nThis helper did not write the token to disk. Keep it private.\n");
 }
 
