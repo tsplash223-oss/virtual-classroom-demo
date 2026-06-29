@@ -1,8 +1,9 @@
-# Green Light Virtual Classroom Frontend
+# Green Light Virtual Classroom Demo Frontend
+
+Demo version for portfolio showcase. No real student data.
 
 Copy `.env.example` to `.env` for local development. Set `VITE_APP_URL` to the
-public frontend origin in deployment (for example,
-`https://YOUR_DEPLOYED_FRONTEND_URL`).
+public frontend origin in deployment.
 
 The application supports student entry links at `/class/:classId`. Configure the
 production web host with an SPA fallback that rewrites this route to

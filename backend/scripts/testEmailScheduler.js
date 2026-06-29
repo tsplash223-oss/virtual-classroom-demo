@@ -29,8 +29,8 @@ try {
   await upsertEmailSchedule({
     assignmentId: "scheduler-test",
     classId: 101,
-    recipient: "student@example.com",
-    payload: { firstName: "Test", className: "Test Class" },
+    recipient: "demo.student@example.com",
+    payload: { firstName: "Alex", className: "Demo Test Class" },
     reminderScheduledFor: "2026-01-01T00:00:00.000Z",
     startingSoonScheduledFor: "2026-01-01T00:05:00.000Z",
   });
@@ -67,8 +67,8 @@ try {
   await upsertEmailSchedule({
     assignmentId: "scheduler-failure-test",
     classId: 102,
-    recipient: "failure@example.com",
-    payload: { firstName: "Failure", className: "Test Class" },
+    recipient: "demo.student@example.com",
+    payload: { firstName: "Jordan", className: "Demo Test Class" },
     reminderScheduledFor: "2026-01-01T00:00:00.000Z",
     startingSoonScheduledFor: "2026-01-01T00:05:00.000Z",
   });

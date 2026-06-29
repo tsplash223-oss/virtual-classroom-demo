@@ -40,6 +40,16 @@ function appendEmailActivity(activity) {
   return next;
 }
 
+function emailResultStatus(response) {
+  return response?.simulated ? "Simulated" : "Sent";
+}
+
+function emailResultMessage(response, fallback) {
+  return response?.simulated
+    ? "Demo mode: email simulated, not sent."
+    : response?.message || fallback;
+}
+
 function updateEmailStatus(id, updates, generatedEmail) {
   const statuses = readEmailStatuses();
   statuses[id] = {
@@ -137,18 +147,22 @@ export async function sendAccountCreatedEmail(student, { automatic = false } = {
       method: "POST",
       body: JSON.stringify(productionPayload(student, student?.assignedClass)),
     });
+    const resultStatus = emailResultStatus(response);
     updateEmailStatus(statusId, {
-      accountEmailStatus: "Sent",
+      accountEmailStatus: resultStatus,
       accountEmailSentAt: new Date().toISOString(),
       accountEmailError: null,
     }, email);
     appendEmailActivity({
       eventKey: automatic ? `account-auto-${student.id}` : undefined,
       type: "Account Email",
-      status: "Sent",
+      status: resultStatus,
       studentId: student.id,
       studentName: formatStudentName(student),
-      description: automatic ? "Account email sent when student was created." : "Account email sent again manually.",
+      description: emailResultMessage(
+        response,
+        automatic ? "Account email sent when student was created." : "Account email sent again manually."
+      ),
     });
     return response;
   } catch (error) {
@@ -324,18 +338,22 @@ async function sendClassEmail(kind, student, classData, assignmentId) {
         assignmentId,
       }),
     });
+    const resultStatus = emailResultStatus(response);
     updateEmailStatus(assignmentId, {
-      [statusField]: "Sent",
+      [statusField]: resultStatus,
       [`${kind}EmailSentAt`]: new Date().toISOString(),
       [`${kind}EmailError`]: null,
     }, email);
     appendEmailActivity({
       type: isReminder ? "Reminder Email" : "Starting Soon Email",
-      status: "Sent",
+      status: resultStatus,
       assignmentId,
       studentId: student?.id,
       studentName: formatStudentName(student),
-      description: `${isReminder ? "Class reminder" : "Starting soon email"} sent manually.`,
+      description: emailResultMessage(
+        response,
+        `${isReminder ? "Class reminder" : "Starting soon email"} sent manually.`
+      ),
     });
     return response;
   } catch (error) {
@@ -374,8 +392,9 @@ export async function sendCertificateCompletionEmail(student, classData, assignm
         certificateFileName: certificate.fileName,
       }),
     });
+    const resultStatus = emailResultStatus(response);
     updateEmailStatus(assignmentId, {
-      certificateEmailStatus: "Sent",
+      certificateEmailStatus: resultStatus,
       certificateEmailSentAt: new Date().toISOString(),
       attachmentName: certificate.fileName,
       certificateId: certificate.id,
@@ -383,11 +402,13 @@ export async function sendCertificateCompletionEmail(student, classData, assignm
     }, email);
     appendEmailActivity({
       type: "Certificate Email",
-      status: "Sent",
+      status: resultStatus,
       assignmentId,
       studentId: student?.id,
       studentName: formatStudentName(student),
-      description: response.attachmentIncluded
+      description: response.simulated
+        ? "Demo mode: email simulated, not sent."
+        : response.attachmentIncluded
         ? "Certificate email sent with the uploaded PDF."
         : "Email sent, attachment support not connected yet.",
     });

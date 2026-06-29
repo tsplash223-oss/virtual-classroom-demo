@@ -117,6 +117,17 @@ const roleNavigation = {
   Student: [{ screen: "studentPortal", label: "Student Portal" }],
 };
 
+const DEMO_NOTE = "Demo version for portfolio showcase. No real student data.";
+
+function DemoBadge({ compact = false }) {
+  return (
+    <div className={compact ? "demo-badge compact" : "demo-badge"} role="note">
+      <strong>DEMO</strong>
+      {!compact && <span>{DEMO_NOTE}</span>}
+    </div>
+  );
+}
+
 function canAccessScreen(currentRole, screen) {
   if (screen === "login") return true;
   if (screen === "classroom") {
@@ -157,8 +168,9 @@ function Sidebar({ role, screen, onNavigate }) {
     <aside className="sidebar">
       <img src={logo} alt="Green Light Drivers Logo" className="sidebar-logo-img" />
 
-      <h2>Green Light Drivers</h2>
-      <p>Virtual Classroom</p>
+      <h2>Green Light Drivers DEMO</h2>
+      <p>Virtual Classroom Demo</p>
+      <DemoBadge compact />
 
       {roleNavigation[role].map((item) => (
         <button
@@ -1052,8 +1064,8 @@ function App() {
       <>
         <div className="topbar">
           <div>
-            <h1>{dashboardTitle}</h1>
-            <p>{dashboardCopy}</p>
+            <h1>{dashboardTitle} DEMO</h1>
+            <p>{dashboardCopy} {DEMO_NOTE}</p>
           </div>
           <div className="topbar-actions">
             {role === "Admin" && (
@@ -1335,12 +1347,21 @@ function App() {
           <div className="brand-section">
             <img src={logo} alt="Green Light Drivers Logo" className="company-logo" />
             <div>
-              <h1>Green Light Drivers</h1>
+              <h1>Green Light Drivers DEMO</h1>
               <p>Virtual Classroom Portal</p>
             </div>
           </div>
 
-          <div className="notice-box">Secure access requires your generated User ID and password.</div>
+          <DemoBadge />
+
+          <div className="notice-box">Secure demo access uses the sample accounts below. {DEMO_NOTE}</div>
+
+          <div className="demo-credentials-card" aria-label="Demo login credentials">
+            <strong>Demo Credentials</strong>
+            <div><span>Admin</span><code>demo-admin / demo123</code></div>
+            <div><span>Instructor</span><code>demo-instructor / demo123</code></div>
+            <div><span>Student</span><code>demo-student / demo123</code></div>
+          </div>
 
           <form className="login-form" onSubmit={(event) => { event.preventDefault(); handleLogin(); }}>
             <label htmlFor="login-user-id">User ID</label>
@@ -1369,9 +1390,9 @@ function App() {
         </div>
 
         <div className="hero-panel">
-          <div className="hero-badge">Company Training Platform</div>
-          <h2>Online Class Access</h2>
-          <p>Sign in to access the tools and classroom portal assigned to your account.</p>
+          <div className="hero-badge">DEMO Portfolio Showcase</div>
+          <h2>Online Class Access Demo</h2>
+          <p>Sign in to explore a sanitized classroom workflow with fake sample records only.</p>
           <div className="hero-features">
             <div><strong>Live Classes</strong><span>Instructor-led virtual sessions</span></div>
             <div><strong>Translation Support</strong><span>Captions for multiple languages</span></div>
@@ -1393,6 +1414,10 @@ function App() {
             onSignOut={handleSignOut}
             homeLabel={role === "Student" ? "Student Portal" : "Dashboard"}
           />
+          <div className="demo-inline-note">
+            <strong>Student Portal DEMO</strong>
+            <span>{DEMO_NOTE}</span>
+          </div>
           <StudentPortalPage
             key={currentStudent?.id || "missing-student"}
             student={currentStudent}
@@ -1443,7 +1468,7 @@ function App() {
             <img src={logo} alt="Green Light Drivers Logo" />
             <div>
               <h1>Green Light Drivers Virtual Classroom</h1>
-              <p>{classroomData.className}</p>
+              <p>{classroomData.className} - DEMO</p>
             </div>
           </div>
 
@@ -1452,6 +1477,11 @@ function App() {
             <button onClick={goHome}>{role === "Student" ? "Student Portal" : "Dashboard"}</button>
             <button onClick={handleSignOut}>Sign Out</button>
           </div>
+        </div>
+
+        <div className="demo-inline-note classroom-demo-note">
+          <strong>Classroom DEMO</strong>
+          <span>{DEMO_NOTE}</span>
         </div>
 
         {classroomHasEnded ? (
@@ -1549,6 +1579,10 @@ function App() {
               Using local data mode. Backend database not connected yet.
             </div>
           )}
+          <div className="demo-inline-note">
+            <strong>Dashboard DEMO</strong>
+            <span>{DEMO_NOTE}</span>
+          </div>
           {dataError && <div className="data-error-banner">{dataError}</div>}
           {renderScreen()}
         </main>

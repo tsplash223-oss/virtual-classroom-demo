@@ -4,9 +4,52 @@ import { generateUserAccountEmail } from "./userAccountEmailService";
 const USER_ACCOUNTS_STORAGE_KEY = "greenLightDrivers.userAccounts";
 const ACCOUNT_RESET_VERSION_KEY = "greenLightDrivers.accountResetVersion";
 const DEFAULT_ADMIN_PENDING_KEY = "greenLightDrivers.defaultAdminCredentialsPending";
-const CURRENT_ACCOUNT_RESET_VERSION = "2026-06-real-login-v1";
-const DEFAULT_ADMIN_USER_ID = "oatilade776";
-const DEFAULT_ADMIN_PASSWORD = "GLD-ADMIN-138817";
+const CURRENT_ACCOUNT_RESET_VERSION = "2026-06-public-demo-v1";
+const DEMO_PASSWORD = "demo123";
+
+const demoAccounts = [
+  {
+    id: "demo-admin-account",
+    firstName: "Demo",
+    lastName: "Admin",
+    email: "admin@example.com",
+    phone: "",
+    role: "Admin",
+    status: "Active",
+    userId: "demo-admin",
+    temporaryPassword: DEMO_PASSWORD,
+    accountEmailStatus: "Demo",
+    isDefaultAdmin: true,
+  },
+  {
+    id: "demo-instructor-account",
+    firstName: "Demo",
+    lastName: "Instructor",
+    email: "instructor@example.com",
+    phone: "",
+    role: "Instructor",
+    status: "Active",
+    userId: "demo-instructor",
+    temporaryPassword: DEMO_PASSWORD,
+    accountEmailStatus: "Demo",
+  },
+  {
+    id: "demo-student-account",
+    studentId: 1,
+    firstName: "Alex",
+    lastName: "Johnson",
+    email: "demo.student@example.com",
+    phone: "(555) 010-1000",
+    language: "Spanish",
+    course: "Defensive Driving",
+    role: "Student",
+    status: "Active",
+    userId: "demo-student",
+    password: DEMO_PASSWORD,
+    temporaryPassword: DEMO_PASSWORD,
+    accountEmailStatus: "Demo",
+  },
+];
 
 function randomDigits(length) {
   const minimum = 10 ** (length - 1);
@@ -49,47 +92,33 @@ export function getUserAccounts() {
 
 export function initializeUserAccounts() {
   let accounts = readUserAccounts();
-  let admin = accounts.find((account) => account.isDefaultAdmin);
-
-  if (!admin) {
-    admin = {
-      id: `admin-${Date.now()}`,
-      firstName: "Osho",
-      lastName: "Atilade",
-      email: "",
-      phone: "",
-      role: "Admin",
-      status: "Active",
-      userId: DEFAULT_ADMIN_USER_ID,
-      temporaryPassword: DEFAULT_ADMIN_PASSWORD,
-      accountEmailStatus: "Not Sent",
-      isDefaultAdmin: true,
-      createdAt: new Date().toISOString(),
-    };
-    accounts = [...accounts, admin];
-    localStorage.setItem(DEFAULT_ADMIN_PENDING_KEY, "true");
-  } else {
-    accounts = accounts.map((account) => {
-      if (!account.isDefaultAdmin) return account;
-      admin = {
-        ...account,
-        status: "Active",
-        userId: DEFAULT_ADMIN_USER_ID,
-        temporaryPassword: DEFAULT_ADMIN_PASSWORD,
-      };
-      return admin;
-    });
+  const resetVersion = localStorage.getItem(ACCOUNT_RESET_VERSION_KEY);
+  if (resetVersion !== CURRENT_ACCOUNT_RESET_VERSION) {
+    accounts = accounts.filter((account) =>
+      !account.isDefaultAdmin &&
+      !["demo-admin", "demo-instructor", "demo-student"].includes(
+        String(account.userId || "").toLowerCase()
+      )
+    );
   }
 
-  // Preserve every existing staff/student account while ensuring the hidden
-  // recovery administrator always exists and retains stable login details.
+  for (const demoAccount of demoAccounts) {
+    const existingIndex = accounts.findIndex((account) =>
+      String(account.userId || "").toLowerCase() === demoAccount.userId
+    );
+    const account = {
+      ...demoAccount,
+      createdAt: accounts[existingIndex]?.createdAt || new Date().toISOString(),
+    };
+    if (existingIndex >= 0) accounts[existingIndex] = { ...accounts[existingIndex], ...account };
+    else accounts.push(account);
+  }
+
   accounts = writeUserAccounts(accounts);
   localStorage.setItem(ACCOUNT_RESET_VERSION_KEY, CURRENT_ACCOUNT_RESET_VERSION);
+  localStorage.removeItem(DEFAULT_ADMIN_PENDING_KEY);
 
-  const bootstrapAdmin = localStorage.getItem(DEFAULT_ADMIN_PENDING_KEY) === "true"
-    ? admin
-    : null;
-  return { accounts, bootstrapAdmin };
+  return { accounts, bootstrapAdmin: null };
 }
 
 export function acknowledgeDefaultAdminCredentials(account) {

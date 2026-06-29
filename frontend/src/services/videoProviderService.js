@@ -3,7 +3,7 @@ import { apiRequest } from "./apiClient";
 export const VIDEO_PROVIDER = "jitsi";
 export const CLASSROOM_CLOSED_MESSAGE = "Classroom opens 30 minutes before the scheduled start time.";
 export const CLASSROOM_MISSING_ROOM_MESSAGE = "This class does not have a saved meeting room.";
-export const VIDEO_PROVIDER_NOT_CONFIGURED_MESSAGE = "Production video provider is not configured.";
+export const VIDEO_PROVIDER_NOT_CONFIGURED_MESSAGE = "Demo video provider is using a local Jitsi room.";
 export const JOIN_WINDOW_MINUTES = 30;
 
 let backendVideoStatus = null;
@@ -17,12 +17,17 @@ function cleanPathPart(value) {
 }
 
 export function getJitsiConfig() {
-  const domain = cleanDomain(import.meta.env?.VITE_JITSI_DOMAIN || "8x8.vc");
+  const domain = cleanDomain(import.meta.env?.VITE_JITSI_DOMAIN || "meet.jit.si");
   const appId = cleanPathPart(import.meta.env?.VITE_JAAS_APP_ID);
   const configured = backendVideoStatus
     ? backendVideoStatus.configured === true
     : Boolean(domain === "8x8.vc" && appId);
-  return { configured, domain, appId };
+  return {
+    configured: configured || domain === "meet.jit.si",
+    demoMode: !configured && domain === "meet.jit.si",
+    domain,
+    appId,
+  };
 }
 
 export function setBackendVideoStatus(status) {
@@ -91,9 +96,11 @@ export function createMeetingLink(session = {}, providerConfig = {}) {
   const roomName = cleanPathPart(session.roomName);
   const domain = cleanDomain(providerConfig.domain);
   const appId = cleanPathPart(providerConfig.appId);
-  return roomName && domain && appId
-    ? `https://${domain}/${appId}/${roomName}`
-    : existingLink;
+  if (!roomName || !domain) return existingLink;
+  if (domain === "meet.jit.si" || providerConfig.demoMode) {
+    return `https://${domain}/${roomName}`;
+  }
+  return appId ? `https://${domain}/${appId}/${roomName}` : existingLink;
 }
 
 export function ensureVideoSettings(session = {}, providerConfig = {}) {
@@ -155,8 +162,10 @@ export function startClassroomSession(classData = {}) {
       const pathParts = providerRoomName.split("/");
       linkMatchesSavedRoom = (
         parsedMeetingLink.hostname === config.domain &&
-        pathParts.length === 2 &&
-        pathParts[1] === savedRoomName
+        (
+          (config.demoMode && pathParts.at(-1) === savedRoomName) ||
+          (pathParts.length === 2 && pathParts[1] === savedRoomName)
+        )
       );
     }
   } catch {
@@ -166,12 +175,13 @@ export function startClassroomSession(classData = {}) {
   const isAvailable = Boolean(config.configured && savedRoomName && meetingLink && linkMatchesSavedRoom);
   return {
     provider: VIDEO_PROVIDER,
-    providerLabel: "Jitsi as a Service",
+    providerLabel: config.demoMode ? "Jitsi demo room" : "Jitsi as a Service",
     joinLink: meetingLink,
     joinMode: classData.joinMode || "embedded",
     savedRoomName,
-    roomName: providerRoomName,
+    roomName: config.demoMode ? savedRoomName : providerRoomName,
     domain: config.domain,
+    demoMode: config.demoMode === true,
     isAvailable,
     message: config.configured ? CLASSROOM_MISSING_ROOM_MESSAGE : VIDEO_PROVIDER_NOT_CONFIGURED_MESSAGE,
     classData,

@@ -84,7 +84,7 @@ function sendRoute(
       if (scheduleKind && assignmentId != null) {
         try {
           await updateScheduleEvent(assignmentId, scheduleKind, {
-            status: "Sent",
+            status: result.simulated ? "Simulated" : "Sent",
             sentAt: new Date().toISOString(),
             error: null,
             messageId: result.messageId,
@@ -101,7 +101,10 @@ function sendRoute(
 
       return res.json({
         success: true,
-        message: attachment
+        simulated: result.simulated === true,
+        message: result.simulated
+          ? "Demo mode: email simulated, not sent."
+          : attachment
           ? "Email sent successfully with certificate attached."
           : "Email sent successfully.",
         to,
@@ -232,7 +235,11 @@ export function registerEmailRoutes(app) {
         subject: String(req.body?.subject || TEST_EMAIL_SUBJECT).trim(),
         body: String(req.body?.body || TEST_EMAIL_BODY).trim(),
       });
-      return res.json({ success: true, message: "Email sent successfully", ...result });
+      return res.json({
+        success: true,
+        message: result.simulated ? "Demo mode: email simulated, not sent." : "Email sent successfully",
+        ...result,
+      });
     } catch (error) {
       console.error("Gmail test email failed", {
         to,

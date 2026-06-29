@@ -47,6 +47,7 @@ function getAutomationStatus(statuses, emailConfig, row) {
 
 function getCompletionStatus(statuses, rowId) {
   if (statuses[rowId]?.certificateEmailStatus === "Sent") return "Sent";
+  if (statuses[rowId]?.certificateEmailStatus === "Simulated") return "Simulated";
   if (statuses[rowId]?.certificateEmailStatus === "Failed") return "Failed";
   return "Manual Required";
 }
@@ -186,7 +187,13 @@ function EmailCenterPage({
     setWorkflowMessage((messages) => ({ ...messages, [key]: null }));
     try {
       await sendAccountCreatedEmail(student);
-      setWorkflowMessage((messages) => ({ ...messages, [key]: "Account email sent successfully." }));
+      const status = getEmailStatuses()[`student-${student.id}`]?.accountEmailStatus;
+      setWorkflowMessage((messages) => ({
+        ...messages,
+        [key]: status === "Simulated"
+          ? "Demo mode: email simulated, not sent."
+          : "Account email sent successfully.",
+      }));
     } catch (error) {
       setWorkflowMessage((messages) => ({ ...messages, [key]: `Account email failed: ${error.message}` }));
     } finally {
@@ -205,7 +212,14 @@ function EmailCenterPage({
       } else {
         await sendStartingSoonNow(row.student, row.classItem, row.id);
       }
-      setWorkflowMessage((messages) => ({ ...messages, [key]: "Email sent successfully." }));
+      const statusField = emailConfig.statusField;
+      const status = getEmailStatuses()[row.id]?.[statusField];
+      setWorkflowMessage((messages) => ({
+        ...messages,
+        [key]: status === "Simulated"
+          ? "Demo mode: email simulated, not sent."
+          : "Email sent successfully.",
+      }));
     } catch (error) {
       setWorkflowMessage((messages) => ({ ...messages, [key]: `Email failed: ${error.message}` }));
     } finally {
@@ -424,7 +438,7 @@ function EmailCenterPage({
             );
             const assignmentCompleted = row.assignmentStatus === "Completed";
             const certificateEmailSent =
-              statuses[row.id]?.certificateEmailStatus === "Sent";
+              ["Sent", "Simulated"].includes(statuses[row.id]?.certificateEmailStatus);
 
             return (
               <section className="content-card email-workflow-card" key={row.id}>
@@ -612,7 +626,7 @@ function EmailCenterPage({
         <div className="section-heading">
           <div>
             <h2>Email Preview</h2>
-            <p>Preview only. Send actions use the backend Gmail service.</p>
+            <p>Preview only. Demo send actions are simulated unless explicitly enabled.</p>
           </div>
         </div>
 

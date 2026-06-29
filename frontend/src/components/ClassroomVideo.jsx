@@ -11,6 +11,18 @@ function ClassroomVideo({ classData, displayName, email = "", userId = "", role 
   useEffect(() => {
     let isCurrent = true;
     if (!session.isAvailable) return () => { isCurrent = false; };
+    if (session.demoMode) {
+      setTokenState({
+        requestKey,
+        credentials: {
+          domain: session.domain,
+          roomName: session.roomName,
+          jwt: undefined,
+        },
+        error: "",
+      });
+      return () => { isCurrent = false; };
+    }
 
     apiRequest("/api/jaas/token", {
       method: "POST",
@@ -30,7 +42,7 @@ function ClassroomVideo({ classData, displayName, email = "", userId = "", role 
       });
 
     return () => { isCurrent = false; };
-  }, [displayName, email, requestKey, role, session.isAvailable, session.savedRoomName, userId]);
+  }, [displayName, email, requestKey, role, session.demoMode, session.domain, session.isAvailable, session.roomName, session.savedRoomName, userId]);
 
   if (!session.isAvailable) {
     return <div className="empty-state">{session.message}</div>;

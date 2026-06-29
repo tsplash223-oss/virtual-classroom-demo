@@ -31,6 +31,10 @@ function getGmailConfiguration() {
   return configuration;
 }
 
+function isDemoEmailSimulationEnabled() {
+  return process.env.DEMO_EMAIL_SEND_ENABLED !== "true";
+}
+
 function sanitizeHeader(value) {
   return String(value).replace(/[\r\n]+/g, " ").trim();
 }
@@ -114,6 +118,15 @@ async function getOAuthAccessToken(configuration) {
 }
 
 export async function sendGmailMessage({ to, subject, body, attachment = null }) {
+  if (isDemoEmailSimulationEnabled()) {
+    return {
+      simulated: true,
+      messageId: `demo-${Date.now()}`,
+      threadId: null,
+      message: "Demo mode: email simulated, not sent.",
+    };
+  }
+
   const configuration = getGmailConfiguration();
   const accessToken = await getOAuthAccessToken(configuration);
   const raw = buildRawMessage({

@@ -86,14 +86,14 @@ export async function checkScheduledEmails({ now = new Date(), sendEmail = sendG
         const gmailResult = await sendEmail({ to: schedule.recipient, ...template });
         const sentAt = new Date().toISOString();
         await updateScheduleEvent(schedule.assignmentId, kind, {
-          status: "Sent",
+          status: gmailResult.simulated ? "Simulated" : "Sent",
           sentAt,
           error: null,
           messageId: gmailResult.messageId || null,
           threadId: gmailResult.threadId || null,
         });
         result.sent += 1;
-        console.info("Scheduled email sent", {
+        console.info(gmailResult.simulated ? "Scheduled email simulated" : "Scheduled email sent", {
           studentName: schedule.studentName,
           recipientEmail: schedule.recipient,
           emailType: kind,

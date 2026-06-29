@@ -1,7 +1,10 @@
-# Green Light Virtual Classroom Backend
+# Green Light Virtual Classroom Demo Backend
+
+Demo version for portfolio showcase. No real student data.
 
 Express backend for shared PostgreSQL records and Google Cloud Translation.
-Gmail API test sending is available through a server-only OAuth2 integration.
+Gmail API sending is simulated by default in this public demo unless
+`DEMO_EMAIL_SEND_ENABLED=true` is set with valid OAuth2 credentials.
 
 ## Setup
 
@@ -55,7 +58,7 @@ tokens must never be added to React or any `VITE_*` environment variable.
 
 ```json
 {
-  "to": "test@example.com",
+  "to": "demo.student@example.com",
   "subject": "Green Light Drivers Test Email",
   "body": "This is a test email from the Green Light Drivers platform."
 }

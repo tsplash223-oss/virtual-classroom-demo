@@ -87,15 +87,15 @@ function normalizeClasses(classes, providerConfig = {}) {
 }
 
 async function getJaasPublicConfig() {
-  const videoStatus = await getBackendVideoStatus();
-  if (!videoStatus?.configured) {
-    throw new Error(VIDEO_PROVIDER_NOT_CONFIGURED_MESSAGE);
-  }
   try {
+    const videoStatus = await getBackendVideoStatus();
+    if (!videoStatus?.configured) {
+      return getJitsiConfig();
+    }
     const config = await apiRequest("/api/jaas/config");
     return { ...config, configured: true };
-  } catch (error) {
-    throw error;
+  } catch {
+    return getJitsiConfig();
   }
 }
 
@@ -137,7 +137,7 @@ export async function createClass(classData) {
     createdAt: classData.createdAt || new Date().toISOString(),
   }, providerConfig);
   if (!preparedClass.roomName || !preparedClass.meetingLink) {
-    throw new Error("Production video provider is not configured.");
+    throw new Error(VIDEO_PROVIDER_NOT_CONFIGURED_MESSAGE);
   }
   console.info("Created class roomName:", preparedClass.roomName);
   try {

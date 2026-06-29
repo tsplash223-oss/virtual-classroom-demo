@@ -20,7 +20,7 @@ const gmailEnvironmentVariables = [
   "GMAIL_CLIENT_ID",
   "GMAIL_CLIENT_SECRET",
   "GMAIL_REFRESH_TOKEN",
-  "GMAIL_SENDER_EMAIL",
+  "DEMO_EMAIL_SEND_ENABLED",
 ];
 
 const languageCodeMap = {
